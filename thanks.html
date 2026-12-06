@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TF9JW28');</script>
+<!-- End Google Tag Manager -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-990214434"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-990214434');
+  </script>
+  <!-- Event snippet for フォーム送信完了 conversion page -->
+  <script>
+    gtag('event', 'conversion', {'send_to': 'AW-990214434/xvPGCOCjwIYcEKLyldgD'});
+  </script>
+  <!-- GTM統一イベント：フォーム種別と設置場所を送る -->
+  <script>
+    (function () {
+      var p = new URLSearchParams(location.search);
+      var v = p.get('v'), loc = p.get('loc');
+      if (['advisory', 'advisory_doc'].indexOf(v) === -1) return;
+      if (['fv', 'mid', 'pricing', 'final'].indexOf(loc) === -1) loc = 'final';
+      window.dataLayer.push({ event: 'generate_lead', form_variant: v, form_location: loc });
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>送信完了 | ルミネージ</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif;
+      background: #f4f6fb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 24px;
+      color: #1a2142;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 56px 40px;
+      text-align: center;
+      max-width: 520px;
+      width: 100%;
+      box-shadow: 0 8px 40px rgba(0,35,124,0.10);
+      border-top: 6px solid #00237c;
+    }
+    h1 { font-size: 1.5rem; font-weight: 700; color: #00237c; margin-bottom: 16px; }
+    p { color: #4a5275; line-height: 1.9; margin-bottom: 28px; }
+    .tel { color: #00237c; font-weight: 700; text-decoration: none; }
+    .btn {
+      display: inline-block;
+      padding: 16px 40px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+    }
+    .btn-doc { background: #fae200; color: #00237c; margin-bottom: 20px; }
+    .btn-back { background: #00237c; color: #fff; }
+    .doc-only { display: none; }
+    .is-doc .doc-only { display: block; }
+    .is-doc .diag-only { display: none; }
+    @media (max-width: 480px) { .card { padding: 44px 22px; } .btn { padding: 15px 24px; } }
+  </style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TF9JW28"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+  <div class="card" id="card">
+    <div class="doc-only">
+      <h1>資料のご請求ありがとうございます</h1>
+      <p>下のボタンから「検索・AIレピュテーション顧問」のサービス資料をダウンロードいただけます。<br>同じリンクをご登録のメールアドレスにもお送りしました。</p>
+      <a class="btn btn-doc" id="doc-link" href="#" target="_blank" rel="noopener">サービス資料（PDF）をダウンロード</a>
+      <p>無料診断やお見積もりのご相談は、お電話でも承ります。<br><a class="tel" href="tel:0355348907">03-5534-8907</a></p>
+    </div>
+    <div class="diag-only">
+      <h1>送信が完了しました</h1>
+      <p>無料診断のご依頼ありがとうございます。<br>内容を確認のうえ、担当者より<strong>半日以内</strong>にご連絡いたします（土日祝日含む）。<br><br>お急ぎの場合はお電話ください。<br><a class="tel" href="tel:0355348907">03-5534-8907</a></p>
+    </div>
+    <a class="btn btn-back" href="index.html">ページへ戻る</a>
+  </div>
+<script>
+  // サービス資料PDFのURL（仮）。PDFができたら差し替える。contact.php の RA_DOC_URL も同じ値にする
+  var RA_DOC_URL = 'https://luminage.co.jp/outline/reputation-advisory/reputation-advisory.pdf';
+  if (new URLSearchParams(location.search).get('v') === 'advisory_doc') {
+    document.getElementById('card').classList.add('is-doc');
+    document.getElementById('doc-link').href = RA_DOC_URL;
+  }
+</script>
+<script type="text/javascript" charset="utf-8" src="https://heatmap.kenga.tech/heatmaps-qkezrsmcnjiuwerp.js"></script>
+</body>
+</html>
