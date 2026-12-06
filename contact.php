@@ -69,8 +69,8 @@ $timing  = clean_input('timing');
 $timing  = in_array($timing, $timings, true) ? $timing : '';
 $message = clean_input('message');
 
-// 必須チェック
-$ok = $company && $dept && $name && $email && $size;
+// 必須チェック（会社名・氏名・メールアドレスのみ必須。部署・役職・従業員規模は任意）
+$ok = $company && $name && $email;
 if ($variant === 'advisory' && !$scope_list) {
     $ok = false;
 }
