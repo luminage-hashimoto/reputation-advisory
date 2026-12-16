@@ -25,7 +25,7 @@
 :root{--ra-navy:#1c2230;--ra-navy-dark:#11151e;--ra-navy-soft:#f1ede3;--ra-yellow:#c9a54e;--ra-yellow-dark:#a3832f;--ra-text:#1e222b;--ra-muted:#474c58;--ra-line:#e0dfda;--ra-bg:#f6f5f2;--ra-gray:#a5a7ad;--ra-radius:10px;--ra-gold:#b8973a;}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 html{scroll-behavior:smooth;scroll-padding-top:76px;}
-body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;color:var(--ra-text);background:#fff;line-height:1.85;font-size:20px;font-weight:500;overflow-x:hidden;}
+body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;color:var(--ra-text);background:#fff;line-height:1.85;font-size:20px;font-weight:500;overflow-x:hidden;word-break:keep-all;overflow-wrap:break-word;}
 .ra-body img{max-width:100%;height:auto;}
 .ra-body a{color:inherit;}
 .ra-container{max-width:1120px;margin:0 auto;padding:0 20px;}
@@ -80,6 +80,9 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
 .ra-indiv{margin-top:56px;background:#fff;border:1px solid var(--ra-line);border-radius:var(--ra-radius);padding:32px;}
 .ra-indiv-lead{margin-bottom:20px;}
 .ra-indiv-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:14px;}
+.ra-indiv-card,.ra-reason{min-width:0;}
+.ra-h2,.ra-lead,.ra-figure-caption,.ra-body h3{text-wrap:balance;}
+
 .ra-indiv-card{background:var(--ra-bg);border-radius:var(--ra-radius);border-top:4px solid var(--ra-navy);padding:20px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:10px;}
 .ra-indiv-name{font-size:18px;font-weight:700;color:var(--ra-navy);line-height:1.5;}
 .ra-indiv-price{font-size:30px;font-weight:900;color:var(--ra-navy);line-height:1.2;}
@@ -434,7 +437,7 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
       <li><a href="#ra-cases">事例</a></li>
       <li><a href="#ra-faq">FAQ</a></li>
     </ul>
-    <a href="tel:0355348907" class="ra-header-tel"><small>お電話でのご相談</small>03-5534-8907</a>
+    <a href="tel:0355348907" class="ra-header-tel"><small>お電話での<wbr>ご相談</small>03-5534-8907</a>
     <a href="#ra-form-doc" class="ra-btn ra-btn--primary">資料ダウンロード</a>
   </div>
 </header>
@@ -443,15 +446,15 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
 
 <!-- FV -->
 <section class="ra-fv" id="ra-fv">
-  <h1 class="ra-visually-hidden">風評被害対策・評判管理顧問｜検索、口コミ、生成AI全てに対応！企業の評判を管理、対策する顧問サービス</h1>
+  <h1 class="ra-visually-hidden">風評被害対策・評判管理顧問｜検索、<wbr>口コミ、<wbr>生成AI全てに<wbr>対応！<wbr>企業の<wbr>評判を<wbr>管理、<wbr>対策する<wbr>顧問サービス</h1>
   <div class="ra-fv-visual">
     <img src="top.jpg" srcset="top-sp.jpg 960w, top.jpg 1672w" sizes="100vw" width="1672" height="941" fetchpriority="high" alt="法人向け 風評被害対策・評判管理顧問。検索、口コミ、生成AI全てに対応！企業の評判を管理、対策する顧問サービス。Google・Yahoo!・Bingの検索結果やサジェスト、口コミサイト、SNS、ChatGPT・Google AI Mode・Copilotなどの生成AIまで、監視から改善施策の実行までワンストップで提供。創業13年以上、取引実績600社以上、サジェスト対策9,000KW以上、サジェスト改善率98%。初期費用0円、月額20万円〜。">
     <a href="#ra-form-diagnosis" class="ra-fv-hotspot ra-fv-hotspot--diagnosis" aria-label="自社の評判を無料診断する"></a>
     <a href="#ra-form-doc" class="ra-fv-hotspot ra-fv-hotspot--doc" aria-label="サービス資料をダウンロード（無料）"></a>
   </div>
   <div class="ra-fv-ctas ra-fv-ctas--sp">
-    <a href="#ra-form-diagnosis" class="ra-btn ra-btn--primary ra-btn--lg">自社の評判を無料診断する</a>
-    <a href="#ra-form-doc" class="ra-btn ra-btn--outline ra-btn--lg">サービス資料をダウンロード（無料）</a>
+    <a href="#ra-form-diagnosis" class="ra-btn ra-btn--primary ra-btn--lg">自社の<wbr>評判を<wbr>無料診断する</a>
+    <a href="#ra-form-doc" class="ra-btn ra-btn--outline ra-btn--lg">サービス資料を<wbr>ダウンロード<wbr>（無料）</a>
   </div>
 </section>
 
@@ -460,24 +463,24 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
   <div class="ra-container">
     <div class="ra-head ra-head--center">
       <span class="ra-eyebrow">WHY LUMINAGE</span>
-      <h2 class="ra-h2">ルミネージが選ばれる理由</h2>
+      <h2 class="ra-h2">ルミネージが<wbr>選ばれる<wbr>理由</h2>
     </div>
     <div class="ra-reasons">
       <div class="ra-reason">
-        <h3>13年以上・600社以上の風評被害対策実績</h3>
-        <p>サジェスト対策9,000キーワード以上、取引実績600社以上。各社の課題に応じた改善施策を提案します。</p>
+        <h3>13年以上<wbr>・600社以上の<wbr>風評被害対策実績</h3>
+        <p>サジェスト対策9,000キーワード以上、<wbr>取引実績600社以上。<wbr>各社の<wbr>課題に<wbr>応じた<wbr>改善施策を<wbr>提案します。</p>
       </div>
       <div class="ra-reason">
-        <h3>監視だけでなく、具体的な対策まで実行</h3>
-        <p>検出・報告だけで終わらず、サジェスト・逆SEO・口コミ対策など課題に応じた施策を実行します。</p>
+        <h3>監視だけでなく、<wbr>具体的な<wbr>対策まで<wbr>実行</h3>
+        <p>検出・報告だけで<wbr>終わらず、<wbr>サジェスト・逆SEO・口コミ対策など<wbr>課題に<wbr>応じた<wbr>施策を<wbr>実行します。</p>
       </div>
       <div class="ra-reason">
-        <h3>生成AIを含む包括的な評判管理</h3>
-        <p>ChatGPT・Google AI Mode・Copilotの監視・誤情報対応・参照情報の整備まで、生成AI対策も一つの窓口で対応します。</p>
+        <h3>生成AIを<wbr>含む包括的な<wbr>評判管理</h3>
+        <p>ChatGPT・Google AI Mode・Copilotの<wbr>監視・誤情報対応・参照情報の<wbr>整備まで、<wbr>生成AI対策も<wbr>一つの<wbr>窓口で<wbr>対応します。</p>
       </div>
       <div class="ra-reason">
-        <h3>代表が直接担当する外部専門顧問</h3>
-        <p>相談から施策実行まで代表が直接担当。外注なし、一貫したサポートを提供します。</p>
+        <h3>代表が<wbr>直接担当する<wbr>外部<wbr>専門顧問</h3>
+        <p>相談から<wbr>施策実行まで<wbr>代表が<wbr>直接担当。<wbr>外注なし、<wbr>一貫した<wbr>サポートを<wbr>提供します。</p>
       </div>
     </div>
   </div>
@@ -488,16 +491,16 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
   <div class="ra-container">
     <div class="ra-head">
       <span class="ra-eyebrow">REPUTATION RISK</span>
-      <h2 class="ra-h2">企業の評判は、検索結果だけで<br>形成される時代ではなくなりました。</h2>
-      <p class="ra-lead">求職者・見込み客・取引先が生成AIに企業の評判を質問するケースが増えています。検索結果だけでなく、口コミ・SNS・生成AIを横断した継続的な管理が不可欠です。</p>
+      <h2 class="ra-h2">企業の<wbr>評判は、<wbr>検索結果だけで<br>形成される<wbr>時代ではなくなりました。</h2>
+      <p class="ra-lead">求職者・見込み客・取引先が<wbr>生成AIに<wbr>企業の<wbr>評判を<wbr>質問する<wbr>ケースが<wbr>増えています。<br class="ra-br">検索結果だけでなく、<wbr>口コミ・SNS・生成AIを<wbr>横断した<wbr>継続的な<wbr>管理が<wbr>不可欠です。</p>
     </div>
     <div class="ra-feature ra-feature--risk">
       <figure class="ra-feature-img"><img src="img/risk.webp" width="1232" height="977" loading="lazy" decoding="async" alt="ネット上の評判が影響する4つの領域：採用活動、集客・売上、商談・取引、ブランド価値" class="ra-visual"></figure>
       <div class="ra-risk-list">
-        <div class="ra-risk-item"><div class="ra-risk-num">01</div><div><h3>採用活動への影響</h3><p>求職者が企業名を検索したり生成AIに評判を質問することで、応募・内定承諾の判断に影響します。</p></div></div>
-        <div class="ra-risk-item"><div class="ra-risk-num">02</div><div><h3>集客・売上への影響</h3><p>見込み客がネガティブな検索結果や不正確なAI回答を参考にし、競合他社へ流出します。</p></div></div>
-        <div class="ra-risk-item"><div class="ra-risk-num">03</div><div><h3>商談・企業間取引への影響</h3><p>与信判断や事前調査でネット上の評判・AI回答が参照されることがあります。</p></div></div>
-        <div class="ra-risk-item"><div class="ra-risk-num">04</div><div><h3>企業価値・ブランドへの影響</h3><p>古い情報や事実誤認が継続的に参照され、企業ブランドや信用に影響します。</p></div></div>
+        <div class="ra-risk-item"><div class="ra-risk-num">01</div><div><h3>採用活動への<wbr>影響</h3><p>求職者が<wbr>企業名を<wbr>検索したり生成AIに<wbr>評判を<wbr>質問する<wbr>ことで、<wbr>応募・内定承諾の<wbr>判断に<wbr>影響します。</p></div></div>
+        <div class="ra-risk-item"><div class="ra-risk-num">02</div><div><h3>集客・売上への<wbr>影響</h3><p>見込み客が<wbr>ネガティブな<wbr>検索結果や<wbr>不正確な<wbr>AI回答を<wbr>参考にし、<wbr>競合他社へ<wbr>流出します。</p></div></div>
+        <div class="ra-risk-item"><div class="ra-risk-num">03</div><div><h3>商談・企業間取引への<wbr>影響</h3><p>与信判断や<wbr>事前調査で<wbr>ネット上の<wbr>評判・AI回答が<wbr>参照される<wbr>ことがあります。</p></div></div>
+        <div class="ra-risk-item"><div class="ra-risk-num">04</div><div><h3>企業価値・ブランドへの<wbr>影響</h3><p>古い<wbr>情報や<wbr>事実誤認が<wbr>継続的に<wbr>参照され、<wbr>企業ブランドや<wbr>信用に<wbr>影響します。</p></div></div>
       </div>
     </div>
       </div>
@@ -508,10 +511,10 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
   <div class="ra-container">
     <div class="ra-head">
       <span class="ra-eyebrow">OUR CONCEPT</span>
-      <h2 class="ra-h2">部分的な風評被害対策から、<br>包括的な評判管理へ。</h2>
-      <p class="ra-lead">個別のサジェスト対策・逆SEO・口コミ対策だけでは、横断的な評判管理は困難です。ルミネージは複数媒体の継続監視から課題分析・施策実行・効果検証まで一貫して対応します。</p>
+      <h2 class="ra-h2">部<wbr>分的な<wbr>風評被害対策から、<br>包括的な<wbr>評判管理へ。</h2>
+      <p class="ra-lead">個別の<wbr>サジェスト対策・逆SEO・口コミ対策だけでは、<wbr>横断的な<wbr>評判管理は<wbr>困難です。<br class="ra-br">ルミネージは<wbr>複数媒体の<wbr>継続監視から<wbr>課題分析・施策実行・効果検証まで<wbr>一貫して<wbr>対応します。</p>
     </div>
-    <p class="ra-scroll-hint">← 表は横にスクロールできます →</p>
+    <p class="ra-scroll-hint">← 表は<wbr>横に<wbr>スクロールできます →</p>
     <div class="ra-table-wrap">
       <table class="ra-table">
         <thead>
@@ -519,17 +522,17 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
         </thead>
         <tbody>
           <tr><th>サジェスト・関連キーワード対策</th><td class="ra-c">○</td><td class="ra-c">―</td><td class="ra-c ra-col-best">○</td></tr>
-          <tr><th>逆SEO対策</th><td class="ra-c">サービスによる</td><td class="ra-c">―</td><td class="ra-c ra-col-best">○</td></tr>
-          <tr><th>複数媒体の継続監視</th><td class="ra-c">限定的</td><td class="ra-c">○</td><td class="ra-c ra-col-best">○</td></tr>
-          <tr><th>生成AIの回答監視</th><td class="ra-c">サービスによる</td><td class="ra-c">サービスによる</td><td class="ra-c ra-col-best">○</td></tr>
-          <tr><th>AI誤情報への対応</th><td class="ra-c">サービスによる</td><td class="ra-c">原則対象外</td><td class="ra-c ra-col-best">○</td></tr>
-          <tr><th>AIが参照するWeb情報の改善</th><td class="ra-c">サービスによる</td><td class="ra-c">原則対象外</td><td class="ra-c ra-col-best">○</td></tr>
-          <tr><th>課題に応じた具体的な施策</th><td class="ra-c">契約した施策のみ</td><td class="ra-c">原則対象外</td><td class="ra-c ra-col-best">○</td></tr>
-          <tr><th>継続的な評判管理・相談</th><td class="ra-c">サービスによる</td><td class="ra-c">サービスによる</td><td class="ra-c ra-col-best">○</td></tr>
+          <tr><th>逆SEO対策</th><td class="ra-c">サービスに<wbr>よる</td><td class="ra-c">―</td><td class="ra-c ra-col-best">○</td></tr>
+          <tr><th>複数媒体の<wbr>継続監視</th><td class="ra-c">限定的</td><td class="ra-c">○</td><td class="ra-c ra-col-best">○</td></tr>
+          <tr><th>生成AIの<wbr>回答監視</th><td class="ra-c">サービスに<wbr>よる</td><td class="ra-c">サービスに<wbr>よる</td><td class="ra-c ra-col-best">○</td></tr>
+          <tr><th>AI誤情報への<wbr>対応</th><td class="ra-c">サービスに<wbr>よる</td><td class="ra-c">原則対象外</td><td class="ra-c ra-col-best">○</td></tr>
+          <tr><th>AIが<wbr>参照する<wbr>Web情報の<wbr>改善</th><td class="ra-c">サービスに<wbr>よる</td><td class="ra-c">原則対象外</td><td class="ra-c ra-col-best">○</td></tr>
+          <tr><th>課題に<wbr>応じた<wbr>具体的な<wbr>施策</th><td class="ra-c">契約した<wbr>施策のみ</td><td class="ra-c">原則対象外</td><td class="ra-c ra-col-best">○</td></tr>
+          <tr><th>継続的な<wbr>評判管理・相談</th><td class="ra-c">サービスに<wbr>よる</td><td class="ra-c">サービスに<wbr>よる</td><td class="ra-c ra-col-best">○</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="ra-note">※一般的なサービス形態を比較したものであり、特定の事業者との比較ではありません。当社の対応範囲は契約プランによって異なります。</p>
+    <p class="ra-note">※一般的な<wbr>サービス形態を<wbr>比較した<wbr>ものであり、<wbr>特定の<wbr>事業者との<wbr>比較では<wbr>ありません。<wbr>当社の<wbr>対応範囲は<wbr>契約プランに<wbr>よって<wbr>異なります。</p>
   </div>
 </section>
 
@@ -538,10 +541,10 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
   <div class="ra-container">
     <div class="ra-head ra-head--center">
       <span class="ra-eyebrow">ONE-STOP SOLUTION</span>
-      <h2 class="ra-h2">監視から対策、効果検証まで。<br>すべてを一つの窓口で。</h2>
+      <h2 class="ra-h2">監視から<wbr>対策、<wbr>効果検証まで。<br>すべてを<wbr>一つの<wbr>窓口で。</h2>
     </div>
     <figure class="ra-figure"><img src="img/onestop.webp" width="1371" height="421" loading="lazy" decoding="async" alt="監視（リスクを把握）→分析（原因を整理）→対策（施策を実行）→改善（変化を確認）のサイクル" class="ra-visual"></figure>
-    <p class="ra-figure-caption">検索・口コミ・SNS・生成AIを定期監視し、優先順位を決めて施策を実行。変化は月次レポートで報告します。</p>
+    <p class="ra-figure-caption">検索・口コミ・SNS・生成AIを<wbr>定期監視し、<wbr>優先順位を<wbr>決めて<wbr>施策を<wbr>実行。<br class="ra-br">変化は<wbr>月次レポートで<wbr>報告します。</p>
       </div>
 </section>
 
@@ -550,18 +553,18 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
   <div class="ra-container">
     <div class="ra-head">
       <span class="ra-eyebrow">COVERAGE</span>
-      <h2 class="ra-h2">30以上の媒体を対象とした、<br>横断的な評判管理。</h2>
+      <h2 class="ra-h2">30以上の<wbr>媒体を<wbr>対象とした、<br>横断的な<wbr>評判管理。</h2>
     </div>
     <figure class="ra-figure ra-figure--sm"><img src="img/scope.webp" width="1040" height="1033" loading="lazy" decoding="async" alt="監視対象：検索結果、サジェスト、関連キーワード、口コミサイト、SNS・掲示板、生成AI（ChatGPT / AI Mode / Copilot）" class="ra-visual"></figure>
     <div class="ra-scope-grid">
-      <div class="ra-scope"><h3>検索エンジン（Google・Yahoo!・Bing）</h3><ul class="ra-chips"><li>サジェスト（PC・モバイル）</li><li>関連ワード（PC・モバイル）</li><li>検索結果（PC・モバイル）</li><li>ナビゲーションワード（Google）</li><li>他の人はこちらも検索（Google・Yahoo!）</li><li>AIによる概要（AI Overviews）</li></ul></div>
-      <div class="ra-scope ra-scope--ai"><h3>生成AI（全プラン共通・3媒体）</h3><ul class="ra-chips"><li>ChatGPT</li><li>Google AI Mode（AIモード）</li><li>Microsoft Copilot</li></ul></div>
-      <div class="ra-scope"><h3>口コミ・転職サイト</h3><ul class="ra-chips"><li>Googleクチコミ</li><li>OpenWork</li><li>転職会議</li><li>エンゲージ 会社の評判</li><li>キャリコネ</li></ul></div>
-      <div class="ra-scope"><h3>SNS・動画・EC</h3><ul class="ra-chips"><li>X（旧Twitter）</li><li>YouTube（サジェスト・検索結果）</li><li>TikTokサジェスト</li><li>Amazonサジェスト</li><li>楽天サジェスト</li></ul></div>
-      <div class="ra-scope"><h3>掲示板・Q&amp;A</h3><ul class="ra-chips"><li>5ちゃんねる</li><li>したらば掲示板</li><li>爆サイ</li><li>ホストラブ</li><li>メンエス</li><li>Yahoo!知恵袋</li></ul></div>
-      <div class="ra-scope"><h3>その他</h3><ul class="ra-chips"><li>Yahoo!ファイナンス</li><li>JPnumber</li><li>e戸建て</li><li>マンションコミュニティ</li></ul></div>
+      <div class="ra-scope"><h3>検索エンジン<wbr>（Google・Yahoo!・Bing）</h3><ul class="ra-chips"><li>サジェスト<wbr>（PC・モバイル）</li><li>関連ワード<wbr>（PC・モバイル）</li><li>検索結果<wbr>（PC・モバイル）</li><li>ナビゲーションワード<wbr>（Google）</li><li>他の<wbr>人は<wbr>こちらも<wbr>検索<wbr>（Google・Yahoo!）</li><li>AIに<wbr>よる<wbr>概要<wbr>（AI Overviews）</li></ul></div>
+      <div class="ra-scope ra-scope--ai"><h3>生成AI<wbr>（全プラン共通・3媒体）</h3><ul class="ra-chips"><li>ChatGPT</li><li>Google AI Mode<wbr>（AIモード）</li><li>Microsoft Copilot</li></ul></div>
+      <div class="ra-scope"><h3>口コミ・転職サイト</h3><ul class="ra-chips"><li>Googleクチコミ</li><li>OpenWork</li><li>転職会議</li><li>エンゲージ 会社の<wbr>評判</li><li>キャリコネ</li></ul></div>
+      <div class="ra-scope"><h3>SNS・動画・EC</h3><ul class="ra-chips"><li>X<wbr>（旧Twitter）</li><li>YouTube<wbr>（サジェスト・検索結果）</li><li>TikTokサジェスト</li><li>Amazonサジェスト</li><li>楽天サジェスト</li></ul></div>
+      <div class="ra-scope"><h3>掲示板・Q&amp;A</h3><ul class="ra-chips"><li>5ちゃんねる</li><li>したらば<wbr>掲示板</li><li>爆サイ</li><li>ホストラブ</li><li>メンエス</li><li>Yahoo!知恵袋</li></ul></div>
+      <div class="ra-scope"><h3>その<wbr>他</h3><ul class="ra-chips"><li>Yahoo!ファイナンス</li><li>JPnumber</li><li>e戸建て</li><li>マンションコミュニティ</li></ul></div>
     </div>
-    <p class="ra-note">※監視対象および実施可能な改善施策は契約プランや対象媒体によって異なります。</p>
+    <p class="ra-note">※監視対象および<wbr>実施可能な<wbr>改善施策は<wbr>契約プランや<wbr>対象媒体に<wbr>よって<wbr>異なります。</p>
   </div>
 </section>
 
@@ -570,31 +573,31 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
   <div class="ra-container">
     <div class="ra-head">
       <span class="ra-eyebrow">REPUTATION SOLUTIONS</span>
-      <h2 class="ra-h2">問題を発見するだけではなく、<br>改善まで実行する。</h2>
+      <h2 class="ra-h2">問題を<wbr>発見するだけではなく、<br>改善まで<wbr>実行する。</h2>
     </div>
     <div class="ra-feature">
       <figure class="ra-feature-img"><img src="img/suggest.webp" width="1421" height="1028" loading="lazy" decoding="async" alt="サジェスト対策・関連キーワード対策のイメージ：「企業名 評判」「企業名 口コミ」などの候補が「企業名 公式情報」「企業名 サービス」などに改善" class="ra-visual"></figure>
       <div class="ra-feature-text">
         <h3>サジェスト対策</h3>
-        <p>企業名・サービス名・個人名のサジェスト候補語を改善します。Google・Yahoo!・Bingに対応。</p>
+        <p>企業名・<wbr>サービス名・個人名の<wbr>サジェスト候補語を<wbr>改善します。<wbr>Google・Yahoo!・Bingに<wbr>対応。</p>
         <h3>関連キーワード対策</h3>
-        <p>ネガティブな関連キーワードを改善します。経営者・役員などの個人名にも対応。</p>
-        <div class="ra-highlight-box"><div>個人名の関連キーワードなら、</div><div><span class="ra-highlight-num">最短1<span class="ra-highlight-unit">ヶ月</span></span>で改善可能！</div></div>
-        <p class="ra-note">※改善イメージであり、特定の結果を保証するものではありません。改善期間は検索ワード・検索ボリューム・表示状況等によって異なります。</p>
+        <p>ネガティブな<wbr>関連キーワードを<wbr>改善します。<wbr>経営者・役員などの<wbr>個人名にも<wbr>対応。</p>
+        <div class="ra-highlight-box"><div>個人名の<wbr>関連キーワードなら、</div><div><span class="ra-highlight-num">最短1<span class="ra-highlight-unit">ヶ月</span></span>で<wbr>改善可能！</div></div>
+        <p class="ra-note">※改善イメージであり、<wbr>特定の<wbr>結果を<wbr>保証する<wbr>ものでは<wbr>ありません。<wbr>改善期間は<wbr>検索ワード・検索ボリューム・<wbr>表示状況等に<wbr>よって<wbr>異なります。</p>
       </div>
     </div>
     <div class="ra-feature ra-feature--reverse">
       <figure class="ra-feature-img"><img src="img/reverse-seo.webp" width="1429" height="1017" loading="lazy" decoding="async" alt="逆SEO（検索結果改善）のイメージ：公式サイト・企業情報ページ・プレスリリースを上位にし、ネガティブな情報ページの順位を下げる" class="ra-visual"></figure>
       <div class="ra-feature-text">
-        <h3>逆SEO対策（検索結果改善）</h3>
-        <p>検索上位のネガティブな記事・掲示板に対し、公式コンテンツの強化と情報発信で検索結果全体を改善します。</p>
-        <p class="ra-note">※改善イメージであり、特定の結果を保証するものではありません。</p>
+        <h3>逆SEO対策<wbr>（検索結果<wbr>改善）</h3>
+        <p>検索上位の<wbr>ネガティブな<wbr>記事・掲示板に<wbr>対し、<wbr>公式コンテンツの<wbr>強化と<wbr>情報発信で<wbr>検索結果<wbr>全体を<wbr>改善します。</p>
+        <p class="ra-note">※改善イメージであり、<wbr>特定の<wbr>結果を<wbr>保証する<wbr>ものでは<wbr>ありません。</p>
       </div>
     </div>
     <div class="ra-solution">
       <div class="ra-solution-head"><h3>口コミ対策支援</h3></div>
       <div class="ra-solution-body">
-        <ul class="ra-list-2col"><li>口コミの内容・評価・件数の監視</li><li>ネガティブな投稿内容の傾向分析</li><li>口コミへの返信方針の策定</li><li>企業情報や採用情報の改善</li><li>規約違反投稿に関する通報手続きの支援</li><li>適切なフィードバック収集支援</li></ul>
+        <ul class="ra-list-2col"><li>口コミの<wbr>内容・評価・件数の<wbr>監視</li><li>ネガティブな<wbr>投稿内容の<wbr>傾向分析</li><li>口コミへの<wbr>返信方<wbr>針の<wbr>策定</li><li>企業情報や<wbr>採用情報の<wbr>改善</li><li>規約違反投稿に<wbr>関する<wbr>通報手続きの<wbr>支援</li><li>適切な<wbr>フィードバック収集支援</li></ul>
       </div>
     </div>
     </div>
@@ -605,68 +608,68 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
   <div class="ra-container">
     <div class="ra-head">
       <span class="ra-eyebrow">AI REPUTATION MANAGEMENT</span>
-      <h2 class="ra-h2">ChatGPT・Google AI Mode・Copilotは、<br>貴社をどのような企業だと回答していますか？</h2>
-      <p class="ra-lead">古い情報や事実誤認がAIの回答に含まれることがあります。生成AI上の評判を定期監視し、情報環境の改善施策を行います。</p>
+      <h2 class="ra-h2">ChatGPT・Google AI Mode・Copilotは、<br>貴社を<wbr>どのような<wbr>企業だと<wbr>回答していますか？</h2>
+      <p class="ra-lead">古い<wbr>情報や<wbr>事実誤認が<wbr>AIの<wbr>回答に<wbr>含まれる<wbr>ことがあります。<br class="ra-br">生成AI上の<wbr>評判を<wbr>定期監視し、<wbr>情報環境の<wbr>改善施策を<wbr>行います。</p>
     </div>
     <figure class="ra-figure ra-figure--md"><img src="img/ai.webp" width="1395" height="1073" loading="lazy" decoding="async" alt="ChatGPT・Google AI Mode・Copilotの回答を監視し、誤情報の確認・参照元の確認・情報整備を行うイメージ" class="ra-visual"></figure>
-    <p class="ra-figure-caption">全プラン共通で ChatGPT・Google AI Mode・Microsoft Copilot の3媒体を監視します。</p>
+    <p class="ra-figure-caption">全プラン共通で ChatGPT・Google AI Mode・Microsoft Copilot の<wbr>3媒体を<wbr>監視します。</p>
     <div class="ra-ai-approaches">
       <div class="ra-ai-approach">
-        <div class="ra-ai-approach-head"><div class="ra-ai-approach-num">AI対策 01</div><h3>特定プロンプトによる定期監視</h3><span class="ra-ai-approach-plan ra-ai-approach-plan--all">全プラン共通</span></div>
+        <div class="ra-ai-approach-head"><div class="ra-ai-approach-num">AI対策 01</div><h3>特定プロンプトに<wbr>よる<wbr>定期監視</h3><span class="ra-ai-approach-plan ra-ai-approach-plan--all">全プラン共通</span></div>
         <div class="ra-ai-approach-body">
-          <p>設定したプロンプトでChatGPT・Google AI Mode・Copilotの3媒体を定期分析します。業種・課題に応じてプロンプトを個別設定します。</p>
-          <p style="font-weight:700;color:var(--ra-navy);font-size:16px;margin-bottom:8px;">監視プロンプトの例</p>
+          <p>設定した<wbr>プロンプトで<wbr>ChatGPT・Google AI Mode・Copilotの<wbr>3媒体を<wbr>定期分析します。<wbr>業種・課題に<wbr>応じて<wbr>プロンプトを<wbr>個別設定します。</p>
+          <p style="font-weight:700;color:var(--ra-navy);font-size:16px;margin-bottom:8px;">監視プロンプトの<wbr>例</p>
           <div class="ra-prompts-list">
-            <div class="ra-prompt-item">株式会社〇〇の評判を教えて</div>
-            <div class="ra-prompt-item">株式会社〇〇はどのような会社ですか？</div>
-            <div class="ra-prompt-item">株式会社〇〇のサービスの口コミや評価を教えて</div>
-            <div class="ra-prompt-item">株式会社〇〇は信頼できる会社ですか？</div>
-            <div class="ra-prompt-item">株式会社〇〇に転職するメリットとデメリットは？</div>
-            <div class="ra-prompt-item">〇〇業界でおすすめの会社を教えて</div>
+            <div class="ra-prompt-item">株式会社〇〇の<wbr>評判を<wbr>教えて</div>
+            <div class="ra-prompt-item">株式会社〇〇は<wbr>どのような<wbr>会社ですか？</div>
+            <div class="ra-prompt-item">株式会社〇〇の<wbr>サービスの<wbr>口コミや<wbr>評価を<wbr>教えて</div>
+            <div class="ra-prompt-item">株式会社〇〇は<wbr>信頼できる<wbr>会社ですか？</div>
+            <div class="ra-prompt-item">株式会社〇〇に<wbr>転職する<wbr>メリットと<wbr>デメリットは？</div>
+            <div class="ra-prompt-item">〇〇業界で<wbr>おすすめの<wbr>会社を<wbr>教えて</div>
           </div>
-          <p style="font-weight:700;color:var(--ra-navy);font-size:16px;margin:14px 0 6px;">主な分析項目</p>
-          <ul><li>ネガティブな言及の有無</li><li>事実誤認の有無</li><li>古い企業情報の有無</li><li>他社との情報混同</li><li>回答の引用元・参照元</li><li>企業が訴求したい情報への言及状況</li><li>前回の回答からの変化</li></ul>
+          <p style="font-weight:700;color:var(--ra-navy);font-size:16px;margin:14px 0 6px;">主な<wbr>分析項目</p>
+          <ul><li>ネガティブな<wbr>言及の<wbr>有無</li><li>事実誤認の<wbr>有無</li><li>古い<wbr>企業情報の<wbr>有無</li><li>他社との<wbr>情報混同</li><li>回答の<wbr>引用元・<wbr>参照元</li><li>企業が<wbr>訴求したい<wbr>情報への<wbr>言及状況</li><li>前回の<wbr>回答からの<wbr>変化</li></ul>
         </div>
       </div>
       <div class="ra-ai-approach">
-        <div class="ra-ai-approach-head"><div class="ra-ai-approach-num">AI対策 02</div><h3>誤情報の訂正・参照元の改善</h3><span class="ra-ai-approach-plan ra-ai-approach-plan--upper">スタンダード・プレミアムプラン</span></div>
+        <div class="ra-ai-approach-head"><div class="ra-ai-approach-num">AI対策 02</div><h3>誤情報の<wbr>訂正・参照元の<wbr>改善</h3><span class="ra-ai-approach-plan ra-ai-approach-plan--upper">スタンダード・プレミアムプラン</span></div>
         <div class="ra-ai-approach-body">
-          <p>事実誤認が含まれていた場合、原因を調査しAI運営会社への報告や参照元への訂正依頼を代行します（貴社承認のもと）。</p>
-          <p style="font-weight:700;color:var(--ra-navy);font-size:16px;margin-bottom:6px;">主な対応内容</p>
-          <ul><li>誤情報の記録と事実関係の確認</li><li>回答の引用元・参照元の調査</li><li>正しい情報を裏付ける資料の整理</li><li>AI運営会社への事実誤認の報告・情報提供</li><li>参照元サイトへの客観的な誤情報の訂正依頼</li><li>訂正依頼後の回答内容の継続確認</li></ul>
-          <p class="ra-note">対応可能な範囲において、クライアントの承認のもと、客観的な事実誤認に関する任意の訂正依頼や情報提供を代行します。法的な権利行使としての削除請求、名誉毀損等の法的判断、法的交渉の代理は行いません。</p>
+          <p>事実誤認が<wbr>含まれていた<wbr>場合、<wbr>原因を<wbr>調査しAI運営会社への<wbr>報告や<wbr>参照元への<wbr>訂正依頼を<wbr>代行します<wbr>（貴社承認のもと）。</p>
+          <p style="font-weight:700;color:var(--ra-navy);font-size:16px;margin-bottom:6px;">主な<wbr>対応内容</p>
+          <ul><li>誤情報の<wbr>記録と<wbr>事実関係の<wbr>確認</li><li>回答の<wbr>引用元・<wbr>参照元の<wbr>調査</li><li>正しい<wbr>情報を<wbr>裏付ける<wbr>資料の<wbr>整理</li><li>AI運営会社への<wbr>事実誤認の<wbr>報告・情報提供</li><li>参照元サイトへの<wbr>客観的な<wbr>誤情報の<wbr>訂正依頼</li><li>訂正依頼後の<wbr>回答内容の<wbr>継続確認</li></ul>
+          <p class="ra-note">対応可能な<wbr>範囲に<wbr>おいて、<wbr>クライアントの<wbr>承認のもと、<wbr>客観的な<wbr>事実誤認に<wbr>関する<wbr>任意の<wbr>訂正依頼や<wbr>情報提供を<wbr>代行します。<wbr>法的な<wbr>権利行使と<wbr>しての<wbr>削除請求、<wbr>名誉毀損等の<wbr>法的判断、<wbr>法的交渉の<wbr>代理は<wbr>行いません。</p>
         </div>
       </div>
       <div class="ra-ai-approach">
-        <div class="ra-ai-approach-head"><div class="ra-ai-approach-num">AI対策 03</div><h3>企業の強み・実績をAIに正しく認識させるための情報整備</h3><span class="ra-ai-approach-plan ra-ai-approach-plan--upper">スタンダード・プレミアムプラン</span></div>
+        <div class="ra-ai-approach-head"><div class="ra-ai-approach-num">AI対策 03</div><h3>企業の<wbr>強み・実績を<wbr>AIに<wbr>正しく<wbr>認識させる<wbr>ための<wbr>情報整備</h3><span class="ra-ai-approach-plan ra-ai-approach-plan--upper">スタンダード・プレミアムプラン</span></div>
         <div class="ra-ai-approach-body">
-          <p>強みや実績がAI回答に不足している場合、公式サイトの改善・実績コンテンツ拡充・外部情報の整合性改善などを通じ、AIが正確な情報を参照できる環境を整備します。</p>
-          <p style="font-weight:700;color:var(--ra-navy);font-size:16px;margin-bottom:6px;">主な対応内容</p>
-          <ul><li>コーポレートサイトの企業情報・サービス情報の改善</li><li>実績・導入事例・専門性に関するコンテンツの拡充</li><li>FAQや構造化データの整備</li><li>既存記事のリライト・情報更新</li><li>外部メディアに掲載されている企業情報の整合性改善</li><li>新規Webコンテンツの企画・制作（スタンダード月2本相当、プレミアム月4本相当）</li><li>訴求したい内容のAI回答への反映状況の確認</li></ul>
+          <p>強みや<wbr>実績が<wbr>AI回答に<wbr>不足している<wbr>場合、<wbr>公式サイトの<wbr>改善・実績コンテンツ拡充・外部情報の<wbr>整合性改善などを<wbr>通じ、<wbr>AIが<wbr>正確な<wbr>情報を<wbr>参照できる<wbr>環境を<wbr>整備します。</p>
+          <p style="font-weight:700;color:var(--ra-navy);font-size:16px;margin-bottom:6px;">主な<wbr>対応内容</p>
+          <ul><li>コーポレートサイトの<wbr>企業情報・サービス情報の<wbr>改善</li><li>実績・導入事例・<wbr>専門性に<wbr>関する<wbr>コンテンツの<wbr>拡充</li><li>FAQや<wbr>構造化データの<wbr>整備</li><li>既存記事の<wbr>リライト・情報更新</li><li>外部<wbr>メディアに<wbr>掲載されている<wbr>企業情報の<wbr>整合性改善</li><li>新規Webコンテンツの<wbr>企画・制作<wbr>（スタンダード月2本相当、<wbr>プレミアム月4本相当）</li><li>訴求したい<wbr>内容の<wbr>AI回答への<wbr>反映状況の<wbr>確認</li></ul>
         </div>
       </div>
     </div>
     <div style="margin-top:40px;">
-      <h3 style="font-size:20px;color:var(--ra-navy);font-weight:700;margin-bottom:8px;">AI回答の改善イメージ</h3>
-      <p style="font-size:16px;color:var(--ra-muted);margin-bottom:16px;">対象プロンプト：「株式会社〇〇の評判を教えて」</p>
+      <h3 style="font-size:20px;color:var(--ra-navy);font-weight:700;margin-bottom:8px;">AI回答の<wbr>改善イメージ</h3>
+      <p style="font-size:16px;color:var(--ra-muted);margin-bottom:16px;">対象プロンプト：<wbr>「株式会社〇〇の<wbr>評判を<wbr>教えて」</p>
       <div class="ra-ai-ba">
         <div class="ra-ai-ba-side">
-          <div class="ra-ai-ba-head ra-ai-ba-head--before">BEFORE：対策前の回答イメージ</div>
+          <div class="ra-ai-ba-head ra-ai-ba-head--before">BEFORE：対策前の<wbr>回答イメージ</div>
           <div class="ra-ai-ba-body">
-            <div class="ra-ai-ba-chat">株式会社〇〇は法人向けITサービスを提供する企業です。従業員数は約30名とされており、一部ではサポート体制への懸念も指摘されています。詳しい導入実績については確認できませんでした。</div>
-            <div class="ra-ai-ba-issues"><p style="font-weight:700;font-size:14px;color:var(--ra-muted);margin-bottom:4px;">対策前の課題</p><ul style="list-style:none;font-size:14px;color:#b0122f;"><li>✗ 古い従業員数が記載されている</li><li>✗ 現在のサポート体制が反映されていない</li><li>✗ 導入実績への言及がない</li></ul></div>
+            <div class="ra-ai-ba-chat">株式会社〇〇は<wbr>法人向けITサービスを<wbr>提供する<wbr>企業です。<wbr>従業員数は<wbr>約30名と<wbr>されており、<wbr>一部では<wbr>サポート体制への<wbr>懸念も<wbr>指摘されています。<wbr>詳しい<wbr>導入実績に<wbr>ついては<wbr>確認できませんでした。</div>
+            <div class="ra-ai-ba-issues"><p style="font-weight:700;font-size:14px;color:var(--ra-muted);margin-bottom:4px;">対策前の<wbr>課題</p><ul style="list-style:none;font-size:14px;color:#b0122f;"><li>✗ 古い<wbr>従業員数が<wbr>記載されている</li><li>✗ 現在の<wbr>サポート体制が<wbr>反映されていない</li><li>✗ 導入実績への<wbr>言及が<wbr>ない</li></ul></div>
           </div>
         </div>
         <div class="ra-ai-ba-arrow">→</div>
         <div class="ra-ai-ba-side">
-          <div class="ra-ai-ba-head ra-ai-ba-head--after">AFTER：改善目標となる回答イメージ</div>
+          <div class="ra-ai-ba-head ra-ai-ba-head--after">AFTER：改善目標と<wbr>なる<wbr>回答イメージ</div>
           <div class="ra-ai-ba-body">
-            <div class="ra-ai-ba-chat">株式会社〇〇は法人向けITサービスを提供する企業です。現在は約80名の従業員を擁し、1,000社以上への導入実績があります。専門スタッフによる導入支援を特徴としており、過去に指摘されていたサポート面についても体制の見直しを実施しています。</div>
-            <div class="ra-ai-ba-issues"><p style="font-weight:700;font-size:14px;color:var(--ra-muted);margin-bottom:4px;">改善目標</p><ul style="list-style:none;font-size:14px;color:#1d6b3a;"><li>✓ 現在の企業情報への更新</li><li>✓ 正確な導入実績への言及</li><li>✓ 事実に基づく改善状況の反映</li></ul></div>
+            <div class="ra-ai-ba-chat">株式会社〇〇は<wbr>法人向けITサービスを<wbr>提供する<wbr>企業です。<wbr>現在は<wbr>約80名の<wbr>従業員を<wbr>擁し、<wbr>1,000社以上<wbr>への<wbr>導入実績が<wbr>あります。<wbr>専門スタッフに<wbr>よる<wbr>導入支援を<wbr>特徴と<wbr>しており、<wbr>過去に<wbr>指摘されていた<wbr>サポート面に<wbr>ついても<wbr>体制の<wbr>見直しを<wbr>実施しています。</div>
+            <div class="ra-ai-ba-issues"><p style="font-weight:700;font-size:14px;color:var(--ra-muted);margin-bottom:4px;">改善目標</p><ul style="list-style:none;font-size:14px;color:#1d6b3a;"><li>✓ 現在の<wbr>企業情報への<wbr>更新</li><li>✓ 正確な<wbr>導入実績への<wbr>言及</li><li>✓ 事実に<wbr>基づく<wbr>改善状況の<wbr>反映</li></ul></div>
           </div>
         </div>
       </div>
-      <p class="ra-note">※架空の企業を使用した改善イメージであり、実際の対策実績ではありません。生成AIの回答を直接操作するものではなく、特定情報の引用・掲載、回答内容の変更、改善結果を保証するものではありません。</p>
+      <p class="ra-note">※架<wbr>空の<wbr>企業を<wbr>使用した<wbr>改善イメージであり、<wbr>実際の<wbr>対策実績では<wbr>ありません。<wbr>生成AIの<wbr>回答を<wbr>直接操作する<wbr>ものではなく、<wbr>特定情報の<wbr>引用・掲載、<wbr>回答内容の<wbr>変更、<wbr>改善結果を<wbr>保証する<wbr>ものでは<wbr>ありません。</p>
     </div>
   </div>
 </section>
@@ -674,10 +677,10 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
 <!-- AI CTA band -->
 <div class="ra-cta-band">
   <div class="ra-container ra-cta-band-inner">
-    <p>生成AIを含めた貴社の評判、一度確認してみませんか？<small>ChatGPT・Google AI Mode・Copilotで自社がどう回答されているかを無料診断します。</small></p>
+    <p>生成AIを<wbr>含めた<wbr>貴社の<wbr>評判、<wbr>一度<wbr>確認してみませんか？<small><wbr>ChatGPT・Google AI Mode・Copilotで<wbr>自社が<wbr>どう<wbr>回答されているかを<wbr>無料診断します。</small></p>
     <div class="ra-cta-band-btns">
-      <a href="#ra-form-diagnosis" class="ra-btn ra-btn--primary">自社の評判を無料診断する</a>
-      <a href="#ra-form-doc" class="ra-btn ra-btn--outline">資料ダウンロード（無料）</a>
+      <a href="#ra-form-diagnosis" class="ra-btn ra-btn--primary">自社の<wbr>評判を<wbr>無料診断する</a>
+      <a href="#ra-form-doc" class="ra-btn ra-btn--outline">資料ダウンロード<wbr>（無料）</a>
     </div>
   </div>
 </div>
@@ -689,46 +692,46 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
     <div class="ra-head">
       <span class="ra-eyebrow">CASE STUDIES</span>
       <h2 class="ra-h2">改善事例</h2>
-      <p class="ra-lead">業種・課題規模を問わず、検索・クチコミ・生成AIを横断した評判管理をサポートしてきました。</p>
+      <p class="ra-lead">業種・課題規模を<wbr>問わず、<wbr>検索・クチコミ・生成AIを<wbr>横断した<wbr>評判管理を<wbr>サポートしてきました。</p>
     </div>
     <div class="ra-cases-grid">
       <div class="ra-case-card">
         <div class="ra-case-tag">製造業・BtoB</div>
-        <h3 class="ra-case-title">採用候補者の検索サジェストに「ブラック」が表示されていた</h3>
-        <p class="ra-case-body">継続的なコンテンツ改善と対策キーワードの強化により、約3か月でサジェストからの除去を実現。採用応募数が前年比で改善。</p>
+        <h3 class="ra-case-title">採用候補者の<wbr>検索サジェストに<wbr>「ブラック」が<wbr>表示されていた</h3>
+        <p class="ra-case-body">継続的な<wbr>コンテンツ改善と<wbr>対策キーワードの<wbr>強化に<wbr>より、<wbr>約3か月で<wbr>サジェストからの<wbr>除去を<wbr>実現。<wbr>採用応募数が<wbr>前年比で<wbr>改善。</p>
       </div>
       <div class="ra-case-card">
         <div class="ra-case-tag">小売・EC</div>
-        <h3 class="ra-case-title">競合他社の比較サイトで「要注意」と繰り返し記載されていた</h3>
-        <p class="ra-case-body">検索結果上位の逆SEOと自社コンテンツ強化で、当該ページの表示順位を大幅に後退させることに成功。</p>
+        <h3 class="ra-case-title">競合他社の<wbr>比較サイトで<wbr>「要注意」と<wbr>繰り返し記載されていた</h3>
+        <p class="ra-case-body">検索結果<wbr>上位の<wbr>逆SEOと<wbr>自社コンテンツ強化で、<wbr>当該ページの<wbr>表示順位を<wbr>大幅に<wbr>後退させる<wbr>ことに<wbr>成功。</p>
       </div>
       <div class="ra-case-card">
         <div class="ra-case-tag">人材・派遣</div>
-        <h3 class="ra-case-title">転職口コミサイトに離職した社員の投稿が集中していた</h3>
-        <p class="ra-case-body">規約違反投稿の削除申請と、実態に即した正確な情報発信の強化を並行実施。口コミ全体の評価バランスが改善。</p>
+        <h3 class="ra-case-title">転職口コミサイトに<wbr>離職した<wbr>社員の<wbr>投稿が<wbr>集中していた</h3>
+        <p class="ra-case-body">規約違反投稿の<wbr>削除申請と、<wbr>実態に<wbr>即した<wbr>正確な<wbr>情報発信の<wbr>強化を<wbr>並行実施。<wbr>口コミ全体の<wbr>評価バランスが<wbr>改善。</p>
       </div>
       <div class="ra-case-card">
         <div class="ra-case-tag">医療・クリニック</div>
-        <h3 class="ra-case-title">Googleクチコミに嫌がらせと思われる低評価が連続投稿された</h3>
-        <p class="ra-case-body">ポリシー違反投稿の削除申請と正当な口コミ収集の仕組み整備により、平均評価が回復。</p>
+        <h3 class="ra-case-title">Googleクチコミに<wbr>嫌がらせと<wbr>思われる<wbr>低評価が<wbr>連続投稿された</h3>
+        <p class="ra-case-body">ポリシー違反投稿の<wbr>削除申請と<wbr>正当な<wbr>口コミ収集の<wbr>仕組み整備に<wbr>より、<wbr>平均評価が<wbr>回復。</p>
       </div>
       <div class="ra-case-card">
         <div class="ra-case-tag">ITサービス・SaaS</div>
-        <h3 class="ra-case-title">生成AIが古い炎上情報を事実として回答し続けていた</h3>
-        <p class="ra-case-body">AI参照元となっているコンテンツの修正対応・訂正情報の発信強化により、AI回答内容の更新を促進。</p>
+        <h3 class="ra-case-title">生成AIが<wbr>古い炎上情報を<wbr>事実と<wbr>して<wbr>回答し続けていた</h3>
+        <p class="ra-case-body">AI参照元と<wbr>なっている<wbr>コンテンツの<wbr>修正対応・訂正情報の<wbr>発信強化に<wbr>より、<wbr>AI回答内容の<wbr>更新を<wbr>促進。</p>
       </div>
       <div class="ra-case-card">
         <div class="ra-case-tag">不動産・建設</div>
-        <h3 class="ra-case-title">SNSの誹謗中傷が検索上位にインデックスされていた</h3>
-        <p class="ra-case-body">逆SEOと投稿プラットフォームへの削除申請を組み合わせ、問題コンテンツの検索流入を大幅に低減。</p>
+        <h3 class="ra-case-title">SNSの<wbr>誹謗中傷が<wbr>検索上位に<wbr>インデックスされていた</h3>
+        <p class="ra-case-body">逆SEOと<wbr>投稿プラットフォームへの<wbr>削除申請を<wbr>組み合わせ、<wbr>問題コンテンツの<wbr>検索流入を<wbr>大幅に<wbr>低減。</p>
       </div>
       <div class="ra-case-card">
         <div class="ra-case-tag">食品・飲食</div>
-        <h3 class="ra-case-title">競合を装った組織的低評価投稿でGoogleマップ評価が急落</h3>
-        <p class="ra-case-body">Googleへの異議申し立て・削除申請と、正確な情報に基づく口コミ収集強化により、評価スコアが回復傾向に。</p>
+        <h3 class="ra-case-title">競合を<wbr>装った<wbr>組織的低評価投稿で<wbr>Googleマップ評価が<wbr>急落</h3>
+        <p class="ra-case-body">Googleへの<wbr>異議申し立て・削除申請と、<wbr>正確な<wbr>情報に<wbr>基づく<wbr>口コミ収集強化に<wbr>より、<wbr>評価スコアが<wbr>回復傾向に。</p>
       </div>
     </div>
-    <p class="ra-note" style="margin-top:16px;">掲載の事例はいずれも対策内容・成果の概要を一般化して紹介しており、特定クライアントの情報を含みません。成果には個人差があり、同様の結果を保証するものではありません。</p>
+    <p class="ra-note" style="margin-top:16px;">掲載の<wbr>事例は<wbr>いずれも<wbr>対策内容・<wbr>成果の<wbr>概要を<wbr>一般化して<wbr>紹介しており、<wbr>特定クライアントの<wbr>情報を<wbr>含みません。<wbr>成果には<wbr>個人差が<wbr>あり、<wbr>同様の<wbr>結果を<wbr>保証する<wbr>ものでは<wbr>ありません。</p>
   </div>
 </section>
 
@@ -737,32 +740,32 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
   <div class="ra-container">
     <div class="ra-head">
       <span class="ra-eyebrow">MONTHLY REPORT</span>
-      <h2 class="ra-h2">月次レポートで、対策の進捗を可視化。</h2>
-      <p class="ra-lead">毎月の対策進捗・監視結果・次月の方針を整理したレポートを提供します。対策の根拠と進捗を常にクライアントと共有しながら進めます。</p>
+      <h2 class="ra-h2">月次レポートで、<wbr>対策の<wbr>進捗を<wbr>可視化。</h2>
+      <p class="ra-lead">毎月の<wbr>対策進捗・監視結果<wbr>・次月の<wbr>方針を<wbr>整理した<wbr>レポートを<wbr>提供します。<br class="ra-br">対策の<wbr>根拠と<wbr>進捗を<wbr>常に<wbr>クライアントと<wbr>共有しながら<wbr>進めます。</p>
     </div>
     <div class="ra-report-grid">
       <div class="ra-report-item">
         <div class="ra-report-icon">📊</div>
-        <h3>監視結果サマリ</h3>
-        <p>各媒体の状況を整理してレポートします。</p>
+        <h3>監視結果<wbr>サマリ</h3>
+        <p>各媒体の<wbr>状況を<wbr>整理して<wbr>レポートします。</p>
       </div>
       <div class="ra-report-item">
         <div class="ra-report-icon">📈</div>
         <h3>対策進捗レポート</h3>
-        <p>実施内容・効果・順位変化を項目ごとに報告します。</p>
+        <p>実施内容・効果・順位変化を<wbr>項目ごとに<wbr>報告します。</p>
       </div>
       <div class="ra-report-item">
         <div class="ra-report-icon">🗓</div>
-        <h3>翌月の方針提案</h3>
-        <p>次月の方針・優先度・実施予定をご説明します。</p>
+        <h3>翌月の<wbr>方<wbr>針提案</h3>
+        <p>次月の<wbr>方針・優先度・実施予定を<wbr>ご説明します。</p>
       </div>
       <div class="ra-report-item">
         <div class="ra-report-icon">💬</div>
         <h3>随時相談対応</h3>
-        <p>緊急の炎上やご相談があれば随時対応します。</p>
+        <p>緊急の<wbr>炎上や<wbr>ご相談が<wbr>あれば<wbr>随時対応します。</p>
       </div>
     </div>
-    <div style="background:#e7e5df;border-radius:var(--ra-radius);aspect-ratio:16/6;display:flex;align-items:center;justify-content:center;color:var(--ra-gray);font-size:16px;margin-top:40px;">月次レポートのイメージ画像（準備中）</div>
+    <div style="background:#e7e5df;border-radius:var(--ra-radius);aspect-ratio:16/6;display:flex;align-items:center;justify-content:center;color:var(--ra-gray);font-size:16px;margin-top:40px;">月次レポートの<wbr>イメージ画像<wbr>（準備中）</div>
   </div>
 </section>
 
@@ -771,34 +774,34 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
   <div class="ra-container">
     <div class="ra-head">
       <span class="ra-eyebrow" style="color:var(--ra-yellow);">FREE DIAGNOSIS</span>
-      <h2 class="ra-h2" style="color:#fff;">無料診断でチェックする内容</h2>
-      <p class="ra-lead" style="color:#c8cbd2;">フォームから申し込むと、以下4つの観点で貴社の評判状況を無料でチェックして、担当者からご連絡します。</p>
+      <h2 class="ra-h2" style="color:#fff;">無料診断で<wbr>チェックする<wbr>内容</h2>
+      <p class="ra-lead" style="color:#c8cbd2;">フォームから<wbr>申し込むと、<wbr>以下<wbr>4つの<wbr>観点で<wbr>貴社の<wbr>評判状況を<wbr>無料で<wbr>チェックして、<wbr>担当者から<wbr>ご連絡します。</p>
     </div>
     <div class="ra-diag-panels">
       <div class="ra-diag-panel">
         <div class="ra-diag-panel-num">01</div>
         <h3>サジェスト・関連ワード</h3>
-        <p>社名でのサジェスト・関連ワードにネガティブなキーワードが表示されていないか確認。</p>
+        <p>社名での<wbr>サジェスト・関連ワードに<wbr>ネガティブな<wbr>キーワードが<wbr>表示されていないか確認。</p>
       </div>
       <div class="ra-diag-panel">
         <div class="ra-diag-panel-num">02</div>
-        <h3>検索結果の記事・口コミ</h3>
-        <p>検索上位の記事・掲示板・口コミサイトの内容と全体トーンを確認。</p>
+        <h3>検索結果の<wbr>記事・口コミ</h3>
+        <p>検索上位の<wbr>記事・掲示板・口コミサイトの<wbr>内容と<wbr>全体<wbr>トーンを<wbr>確認。</p>
       </div>
       <div class="ra-diag-panel">
         <div class="ra-diag-panel-num">03</div>
-        <h3>ChatGPTの回答</h3>
-        <p>「〇〇の評判は？」などのプロンプトでChatGPTが回答する内容と情報の正確さを確認。</p>
+        <h3>ChatGPTの<wbr>回答</h3>
+        <p>「〇〇の<wbr>評判は？」などの<wbr>プロンプトで<wbr>ChatGPTが<wbr>回答する<wbr>内容と<wbr>情報の<wbr>正確さを<wbr>確認。</p>
       </div>
       <div class="ra-diag-panel">
         <div class="ra-diag-panel-num">04</div>
         <h3>Google AI Mode・Copilot</h3>
-        <p>Google AI ModeとMicrosoft Copilotも同様に確認し、横断的にレポートします。</p>
+        <p>Google AI Modeと<wbr>Microsoft Copilotも<wbr>同様に<wbr>確認し、<wbr>横断的に<wbr>レポートします。</p>
       </div>
     </div>
     <div style="text-align:center;margin-top:40px;">
-      <a href="#ra-form-diagnosis" class="ra-btn ra-btn--primary" style="font-size:1rem;padding:18px 48px;">自社の評判を無料診断する</a>
-      <p style="margin-top:14px;font-size:15px;color:#c8cbd2;">費用は一切かかりません。診断後の勧誘は行いません。</p>
+      <a href="#ra-form-diagnosis" class="ra-btn ra-btn--primary" style="font-size:1rem;padding:18px 48px;">自社の<wbr>評判を<wbr>無料診断する</a>
+      <p style="margin-top:14px;font-size:15px;color:#c8cbd2;">費用は<wbr>一切かかりません。<wbr>診断後の<wbr>勧誘は<wbr>行いません。</p>
     </div>
   </div>
 </section>
@@ -809,46 +812,46 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
     <div class="ra-head">
       <span class="ra-eyebrow">PRICING</span>
       <h2 class="ra-h2">料金プラン</h2>
-      <p class="ra-lead">監視から対策までまとめてお任せいただける顧問プランを、3つの料金体系でご用意しています。初期費用なし、最短1か月から始められます。</p>
+      <p class="ra-lead">監視から<wbr>対策まで<wbr>まとめて<wbr>お任せいただける<wbr>顧問プランを、<wbr>3つの<wbr>料金体系で<wbr>ご用意しています。<br class="ra-br">初期費用なし、<wbr>最短1か<wbr>月から<wbr>始められます。</p>
     </div>
-    <h3 class="ra-price-subhead"><span>顧問プラン</span>月額固定・3つの料金体系</h3>
+    <h3 class="ra-price-subhead"><span>顧問プラン</span>月額固定・<wbr>3つの<wbr>料金体系</h3>
     <div class="ra-plan-cards">
       <div class="ra-plan-card">
         <div class="ra-plan-name">ベーシック</div>
-        <div class="ra-plan-price">200,000<small>円/月（税別）</small></div>
+        <div class="ra-plan-price">200,000<small>円/月<wbr>（税別）</small></div>
         <ul class="ra-plan-features">
-          <li>検索・口コミ・SNS・掲示板の継続監視</li>
-          <li>サジェスト対策（1キーワード）</li>
-          <li>関連キーワード対策（1キーワード）</li>
+          <li>検索・口コミ・SNS・掲示板の<wbr>継続監視</li>
+          <li>サジェスト対策<wbr>（1キーワード）</li>
+          <li>関連キーワード対策<wbr>（1キーワード）</li>
           <li>口コミ対策支援</li>
-          <li>生成AI 3媒体の監視・分析</li>
+          <li>生成AI 3媒体の<wbr>監視・分析</li>
           <li>月次レポート＋随時相談</li>
         </ul>
-        <a href="#ra-form-diagnosis" class="ra-btn ra-btn--navy" style="width:100%;text-align:center;display:block;">このプランについて相談する</a>
+        <a href="#ra-form-diagnosis" class="ra-btn ra-btn--navy" style="width:100%;text-align:center;display:block;">この<wbr>プランに<wbr>ついて<wbr>相談する</a>
       </div>
       <div class="ra-plan-card ra-plan-card--rec">
         <div class="ra-plan-rec-badge">おすすめ</div>
         <div class="ra-plan-name">スタンダード</div>
-        <div class="ra-plan-price">350,000<small>円/月（税別）</small></div>
+        <div class="ra-plan-price">350,000<small>円/月<wbr>（税別）</small></div>
         <ul class="ra-plan-features">
-          <li>ベーシックの全内容を含む</li>
-          <li>逆SEO対策（1キーワード）</li>
-          <li>AI誤情報の訂正申請支援</li>
-          <li>AI参照元の調査・修正依頼</li>
-          <li>AIコンテンツ改善・制作（月2本相当）</li>
+          <li>ベーシックの<wbr>全内容を<wbr>含む</li>
+          <li>逆SEO対策<wbr>（1キーワード）</li>
+          <li>AI誤情報の<wbr>訂正申請支援</li>
+          <li>AI参照元の<wbr>調査・修正依頼</li>
+          <li>AIコンテンツ改善・制作<wbr>（月2本相当）</li>
         </ul>
-        <a href="#ra-form-diagnosis" class="ra-btn ra-btn--outline" style="width:100%;text-align:center;display:block;">このプランについて相談する</a>
+        <a href="#ra-form-diagnosis" class="ra-btn ra-btn--outline" style="width:100%;text-align:center;display:block;">この<wbr>プランに<wbr>ついて<wbr>相談する</a>
       </div>
       <div class="ra-plan-card">
         <div class="ra-plan-name">プレミアム</div>
-        <div class="ra-plan-price">500,000<small>円/月（税別）</small></div>
+        <div class="ra-plan-price">500,000<small>円/月<wbr>（税別）</small></div>
         <ul class="ra-plan-features">
-          <li>スタンダードの全内容を含む</li>
-          <li>より広い監視対象範囲</li>
-          <li>AIコンテンツ制作（月4本相当）</li>
-          <li>緊急時の優先対応</li>
+          <li>スタンダードの<wbr>全内容を<wbr>含む</li>
+          <li>より<wbr>広い<wbr>監視対象範囲</li>
+          <li>AIコンテンツ制作<wbr>（月4本相当）</li>
+          <li>緊急時の<wbr>優先対応</li>
         </ul>
-        <a href="#ra-form-diagnosis" class="ra-btn ra-btn--navy" style="width:100%;text-align:center;display:block;">このプランについて相談する</a>
+        <a href="#ra-form-diagnosis" class="ra-btn ra-btn--navy" style="width:100%;text-align:center;display:block;">この<wbr>プランに<wbr>ついて<wbr>相談する</a>
       </div>
     </div>
     <div style="margin-top:48px;overflow-x:auto;">
@@ -862,38 +865,38 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
           </tr>
         </thead>
         <tbody>
-          <tr><td>検索・口コミ・SNS・掲示板の監視</td><td>✓</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
-          <tr><td>生成AI 3媒体（ChatGPT / Google AI Mode / Copilot）の監視・分析</td><td>✓</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
-          <tr><td>サジェスト対策（1キーワード）</td><td>✓</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
-          <tr><td>関連キーワード対策（1キーワード）</td><td>✓</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
-          <tr><td>口コミ対策支援（削除申請・改善施策）</td><td>✓</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
+          <tr><td>検索・口コミ・SNS・掲示板の<wbr>監視</td><td>✓</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
+          <tr><td>生成AI 3媒体<wbr>（ChatGPT / Google AI Mode / Copilot）の<wbr>監視・分析</td><td>✓</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
+          <tr><td>サジェスト対策<wbr>（1キーワード）</td><td>✓</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
+          <tr><td>関連キーワード対策<wbr>（1キーワード）</td><td>✓</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
+          <tr><td>口コミ対策支援<wbr>（削除申請・改善施策）</td><td>✓</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
           <tr><td>月次レポート＋随時相談</td><td>✓</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
-          <tr><td>逆SEO対策（1キーワード）</td><td>—</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
-          <tr><td>AI誤情報の訂正申請支援</td><td>—</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
-          <tr><td>AI参照元の調査・修正依頼</td><td>—</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
+          <tr><td>逆SEO対策<wbr>（1キーワード）</td><td>—</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
+          <tr><td>AI誤情報の<wbr>訂正申請支援</td><td>—</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
+          <tr><td>AI参照元の<wbr>調査・修正依頼</td><td>—</td><td class="ra-plan-table--rec">✓</td><td>✓</td></tr>
           <tr><td>AIコンテンツ改善・制作</td><td>—</td><td class="ra-plan-table--rec">月2本相当</td><td>月4本相当</td></tr>
           <tr><td>監視対象範囲</td><td>標準</td><td class="ra-plan-table--rec">標準</td><td>拡大</td></tr>
-          <tr><td>緊急時の優先対応</td><td>—</td><td class="ra-plan-table--rec">—</td><td>✓</td></tr>
-          <tr class="ra-plan-table-price"><td>月額（税別）</td><td>200,000円</td><td class="ra-plan-table--rec">350,000円</td><td>500,000円</td></tr>
+          <tr><td>緊急時の<wbr>優先対応</td><td>—</td><td class="ra-plan-table--rec">—</td><td>✓</td></tr>
+          <tr class="ra-plan-table-price"><td>月額<wbr>（税別）</td><td>200,000円</td><td class="ra-plan-table--rec">350,000円</td><td>500,000円</td></tr>
         </tbody>
       </table>
     </div>
     <div class="ra-indiv">
-      <h3 class="ra-price-subhead"><span>個別施策</span>必要な施策だけのご契約も可能です</h3>
-      <p class="ra-indiv-lead">顧問プランのほか、特定の施策のみを個別にご契約いただくこともできます。料金の一例は以下のとおりです。</p>
+      <h3 class="ra-price-subhead"><span>個別施策</span>必要な<wbr>施策だけの<wbr>ご契約も<wbr>可能です</h3>
+      <p class="ra-indiv-lead">顧問プランの<wbr>ほか、<wbr>特定の<wbr>施策のみを<wbr>個別に<wbr>ご契約いただく<wbr>ことも<wbr>できます。<wbr>料金の<wbr>一例は<wbr>以下の<wbr>とおりです。</p>
       <div class="ra-indiv-cards">
-        <div class="ra-indiv-card"><div class="ra-indiv-name">サジェスト対策</div><div class="ra-indiv-price"><small>月額</small>25,000<small>円〜（税別）</small></div></div>
-        <div class="ra-indiv-card"><div class="ra-indiv-name">逆SEO対策</div><div class="ra-indiv-price"><small>月額</small>100,000<small>円〜（税別）</small></div></div>
-        <div class="ra-indiv-card"><div class="ra-indiv-name">Googleビジネスプロフィール<br>非表示対策</div><div class="ra-indiv-price"><small>月額</small>48,000<small>円（税別）</small></div></div>
+        <div class="ra-indiv-card"><div class="ra-indiv-name">サジェスト対策</div><div class="ra-indiv-price"><small>月額</small>25,000<small>円〜<wbr>（税別）</small></div></div>
+        <div class="ra-indiv-card"><div class="ra-indiv-name">逆SEO対策</div><div class="ra-indiv-price"><small>月額</small>100,000<small>円〜<wbr>（税別）</small></div></div>
+        <div class="ra-indiv-card"><div class="ra-indiv-name">Googleビジネスプロフィール<br>非表示対策</div><div class="ra-indiv-price"><small>月額</small>48,000<small>円<wbr>（税別）</small></div></div>
       </div>
-      <p class="ra-note">※料金は対象キーワード・媒体・状況によって異なります。上記以外の施策もご相談ください。</p>
-      <div class="ra-indiv-cta"><a href="#ra-form-diagnosis" class="ra-btn ra-btn--navy">個別施策について相談する</a></div>
+      <p class="ra-note">※料金は<wbr>対象キーワード・媒体・状況に<wbr>よって<wbr>異なります。<wbr>上記以外の<wbr>施策も<wbr>ご相談ください。</p>
+      <div class="ra-indiv-cta"><a href="#ra-form-diagnosis" class="ra-btn ra-btn--navy">個別施策に<wbr>ついて<wbr>相談する</a></div>
     </div>
     <div style="margin-top:32px;">
-      <p class="ra-note">・すべてのプランで初期費用はかかりません。最短1か月からご利用いただけます。</p>
-      <p class="ra-note">・「1キーワード」は対策対象のキーワードを1つ選定して集中対応することを意味します。複数キーワード・複数ブランドへの対応はご相談ください。</p>
-      <p class="ra-note">・生成AIの回答を直接操作・保証するものではありません。対策により情報環境を整備し、AI回答の改善を促す取り組みです。</p>
-      <p class="ra-note">・成果の達成時期・度合いは課題の深刻度・検索競合状況などによって異なります。最短1か月での改善は軽微な課題の場合の目安です。</p>
+      <p class="ra-note">・<wbr>すべての<wbr>プランで<wbr>初期費用は<wbr>かかりません。<wbr>最短1か<wbr>月から<wbr>ご利用いただけます。</p>
+      <p class="ra-note">・<wbr>「1キーワード」は<wbr>対策対象の<wbr>キーワードを<wbr>1つ<wbr>選定して<wbr>集中対応する<wbr>ことを<wbr>意味します。<wbr>複数キーワード・複数ブランドへの<wbr>対応は<wbr>ご相談ください。</p>
+      <p class="ra-note">・生成AIの<wbr>回答を<wbr>直接操作・保証する<wbr>ものでは<wbr>ありません。<wbr>対策に<wbr>より<wbr>情報環境を<wbr>整備し、<wbr>AI回答の<wbr>改善を<wbr>促す取り組みです。</p>
+      <p class="ra-note">・成果の<wbr>達成時期・<wbr>度合いは<wbr>課題の<wbr>深刻度・検索競合状況などに<wbr>よって<wbr>異なります。<wbr>最短1か月での<wbr>改善は<wbr>軽微な<wbr>課題の<wbr>場合の<wbr>目安です。</p>
     </div>
   </div>
 </section>
@@ -903,15 +906,15 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
   <div class="ra-container">
     <div class="ra-head">
       <span class="ra-eyebrow">FOR WHOM</span>
-      <h2 class="ra-h2">こんな企業・担当者に選ばれています</h2>
+      <h2 class="ra-h2">こんな<wbr>企業・担当者に<wbr>選ばれています</h2>
     </div>
     <div class="ra-fit-grid">
-      <div class="ra-fit-item"><span class="ra-fit-icon">🏢</span><p>採用活動に影響が出ていて、早期に手を打ちたい</p></div>
-      <div class="ra-fit-item"><span class="ra-fit-icon">🔍</span><p>自社名での検索結果が気になるが、社内に専門知識がない</p></div>
-      <div class="ra-fit-item"><span class="ra-fit-icon">🤖</span><p>ChatGPTなど生成AIでの評判が気になっている</p></div>
-      <div class="ra-fit-item"><span class="ra-fit-icon">📊</span><p>対策を外注したいが、どこに頼めばいいか分からない</p></div>
-      <div class="ra-fit-item"><span class="ra-fit-icon">⚡</span><p>炎上や誹謗中傷が発生しており、早急に対応が必要</p></div>
-      <div class="ra-fit-item"><span class="ra-fit-icon">📋</span><p>現状を把握した上で、継続的な改善体制を整えたい</p></div>
+      <div class="ra-fit-item"><span class="ra-fit-icon">🏢</span><p>採用活動に<wbr>影響が<wbr>出ていて、<wbr>早期に<wbr>手を<wbr>打ちたい</p></div>
+      <div class="ra-fit-item"><span class="ra-fit-icon">🔍</span><p>自社名での<wbr>検索結果が<wbr>気に<wbr>なるが、<wbr>社内に<wbr>専門知識が<wbr>ない</p></div>
+      <div class="ra-fit-item"><span class="ra-fit-icon">🤖</span><p>ChatGPTなど<wbr>生成AIでの<wbr>評判が<wbr>気に<wbr>なっている</p></div>
+      <div class="ra-fit-item"><span class="ra-fit-icon">📊</span><p>対策を<wbr>外注したいが、<wbr>どこに<wbr>頼めばいいか<wbr>分からない</p></div>
+      <div class="ra-fit-item"><span class="ra-fit-icon">⚡</span><p>炎上や<wbr>誹謗中傷が<wbr>発生しており、<wbr>早急に<wbr>対応が<wbr>必要</p></div>
+      <div class="ra-fit-item"><span class="ra-fit-icon">📋</span><p>現状を<wbr>把握した上で、<wbr>継続的な<wbr>改善体制を<wbr>整えたい</p></div>
     </div>
   </div>
 </section>
@@ -921,31 +924,31 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
   <div class="ra-container">
     <div class="ra-head">
       <span class="ra-eyebrow">HOW IT WORKS</span>
-      <h2 class="ra-h2">導入の流れ</h2>
+      <h2 class="ra-h2">導入の<wbr>流れ</h2>
     </div>
     <div class="ra-flow-steps">
       <div class="ra-flow-step">
         <div class="ra-flow-num">01</div>
-        <h3>無料診断のご依頼</h3>
-        <p>フォームまたはお電話でご連絡ください。現状を無料でチェックします。</p>
+        <h3>無料診断の<wbr>ご依頼</h3>
+        <p>フォームまたは<wbr>お電話で<wbr>ご連絡ください。<wbr>現状を<wbr>無料で<wbr>チェックします。</p>
       </div>
       <div class="ra-flow-arrow">→</div>
       <div class="ra-flow-step">
         <div class="ra-flow-num">02</div>
         <h3>現状ヒアリング・提案</h3>
-        <p>オンラインまたはメールでヒアリングし、方針・プランをご提案します。</p>
+        <p>オンラインまたは<wbr>メールで<wbr>ヒアリングし、<wbr>方針・プランを<wbr>ご提案します。</p>
       </div>
       <div class="ra-flow-arrow">→</div>
       <div class="ra-flow-step">
         <div class="ra-flow-num">03</div>
         <h3>契約・対策開始</h3>
-        <p>ご契約後、翌月から対策を開始。初月から監視・レポートを実施します。</p>
+        <p>ご契約後、<wbr>翌月から<wbr>対策を<wbr>開始。<wbr>初月から<wbr>監視・レポートを<wbr>実施します。</p>
       </div>
       <div class="ra-flow-arrow">→</div>
       <div class="ra-flow-step">
         <div class="ra-flow-num">04</div>
         <h3>月次レポート・継続改善</h3>
-        <p>毎月の進捗レポートと随時相談で、評判環境を継続的に改善します。</p>
+        <p>毎月の<wbr>進捗レポートと<wbr>随時相談で、<wbr>評判環境を<wbr>継続的に<wbr>改善します。</p>
       </div>
     </div>
   </div>
@@ -956,56 +959,56 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
   <div class="ra-container">
     <div class="ra-head">
       <span class="ra-eyebrow">FAQ</span>
-      <h2 class="ra-h2">よくあるご質問</h2>
+      <h2 class="ra-h2">よく<wbr>ある<wbr>ご質問</h2>
     </div>
     <div class="ra-faq-list">
       <details class="ra-faq-item">
-        <summary>どのような企業が対象ですか？</summary>
-        <div class="ra-faq-body"><p>業種・規模を問わずご相談いただけますが、特に法人向けビジネス（BtoB）を中心に、採用・営業・IR・ブランド管理に課題を抱える企業のご支援実績が多くあります。まずは無料診断で現状をご確認ください。</p></div>
+        <summary>どのような<wbr>企業が<wbr>対象ですか？</summary>
+        <div class="ra-faq-body"><p>業種・規模を<wbr>問わず<wbr>ご相談いただけますが、<wbr>特に<wbr>法人向けビジネス<wbr>（BtoB）を<wbr>中心に、<wbr>採用・営業・IR・ブランド管理に<wbr>課題を<wbr>抱える<wbr>企業の<wbr>ご支援<wbr>実績が<wbr>多く<wbr>あります。<wbr>まずは<wbr>無料診断で<wbr>現状を<wbr>ご確認ください。</p></div>
       </details>
       <details class="ra-faq-item">
-        <summary>最低契約期間はありますか？</summary>
-        <div class="ra-faq-body"><p>最短1か月からご利用いただけます。ただし、評判改善は継続的な取り組みが効果的なため、3〜6か月以上のご利用をおすすめしています。</p></div>
+        <summary>最低契約期間は<wbr>ありますか？</summary>
+        <div class="ra-faq-body"><p>最短1か<wbr>月から<wbr>ご利用いただけます。<wbr>ただし、<wbr>評判改善は<wbr>継続的な<wbr>取り組みが<wbr>効果的な<wbr>ため、<wbr>3〜6か<wbr>月以上の<wbr>ご利用を<wbr>おすすめしています。</p></div>
       </details>
       <details class="ra-faq-item">
-        <summary>初期費用はかかりますか？</summary>
-        <div class="ra-faq-body"><p>初期費用はかかりません。月額料金のみです。</p></div>
+        <summary>初期費用は<wbr>かかりますか？</summary>
+        <div class="ra-faq-body"><p>初期費用は<wbr>かかりません。<wbr>月額料金のみです。</p></div>
       </details>
       <details class="ra-faq-item">
-        <summary>どのくらいで効果が出ますか？</summary>
-        <div class="ra-faq-body"><p>課題の深刻度・競合状況によって異なります。軽微なサジェスト対策であれば最短1か月程度での改善事例もありますが、逆SEOや生成AI対策は3〜6か月以上かかるケースが一般的です。初回ヒアリング時に目安をご案内します。</p></div>
+        <summary>どの<wbr>くらいで<wbr>効果が<wbr>出ますか？</summary>
+        <div class="ra-faq-body"><p>課題の<wbr>深刻度・競合状況に<wbr>よって<wbr>異なります。<wbr>軽微な<wbr>サジェスト対策で<wbr>あれば<wbr>最短1か<wbr>月程度での<wbr>改善事例も<wbr>ありますが、<wbr>逆SEOや<wbr>生成AI対策は<wbr>3〜6か<wbr>月以上<wbr>かかる<wbr>ケースが<wbr>一般的です。<wbr>初回ヒアリング時に<wbr>目安を<wbr>ご案内します。</p></div>
       </details>
       <details class="ra-faq-item">
-        <summary>生成AIの回答を直接書き換えることはできますか？</summary>
-        <div class="ra-faq-body"><p>生成AIの回答を直接操作・変更することはできません。AIが参照するWebコンテンツや情報源を整備することで、回答内容の改善を促す取り組みを行います。</p></div>
+        <summary>生成AIの<wbr>回答を<wbr>直接書き換える<wbr>ことは<wbr>できますか？</summary>
+        <div class="ra-faq-body"><p>生成AIの<wbr>回答を<wbr>直接操作・変更する<wbr>ことは<wbr>できません。<wbr>AIが<wbr>参照する<wbr>Webコンテンツや<wbr>情報源を<wbr>整備する<wbr>ことで、<wbr>回答内容の<wbr>改善を<wbr>促す取り組みを<wbr>行います。</p></div>
       </details>
       <details class="ra-faq-item">
-        <summary>成果を保証してもらえますか？</summary>
-        <div class="ra-faq-body"><p>特定の成果（順位・削除・AI回答内容）を保証することはできません。検索エンジンや生成AI・各プラットフォームの仕様変更の影響を受けるため、継続的な取り組みと状況に応じた方針調整でご支援します。</p></div>
+        <summary>成果を<wbr>保証して<wbr>もらえますか？</summary>
+        <div class="ra-faq-body"><p>特定の<wbr>成果<wbr>（順位・削除・AI回答内容）を<wbr>保証する<wbr>ことは<wbr>できません。<wbr>検索エンジンや<wbr>生成AI・各プラットフォームの<wbr>仕様変更の<wbr>影響を<wbr>受ける<wbr>ため、<wbr>継続的な<wbr>取り組みと<wbr>状況に<wbr>応じた方<wbr>針調整で<wbr>ご支援します。</p></div>
       </details>
       <details class="ra-faq-item">
-        <summary>サジェスト・関連ワードはどこまで対応できますか？</summary>
-        <div class="ra-faq-body"><p>各プランで1キーワードを対象に集中対応します。複数ブランド・複数キーワードへの対応はご相談ください。なお、検索エンジンの仕様上、特定のサジェストを即座に消去することは保証できません。</p></div>
+        <summary>サジェスト・関連ワードは<wbr>どこまで<wbr>対応できますか？</summary>
+        <div class="ra-faq-body"><p>各プランで<wbr>1キーワードを<wbr>対象に<wbr>集中対応します。<wbr>複数ブランド・複数キーワードへの<wbr>対応は<wbr>ご相談ください。<wbr>なお、<wbr>検索エンジンの<wbr>仕様上、<wbr>特定の<wbr>サジェストを<wbr>即座に<wbr>消去する<wbr>ことは<wbr>保証できません。</p></div>
       </details>
       <details class="ra-faq-item">
-        <summary>口コミの削除は必ずできますか？</summary>
-        <div class="ra-faq-body"><p>各プラットフォームのポリシーに基づく削除申請を代行しますが、削除を保証するものではありません。正当な申請であっても、プラットフォームの判断によって削除が認められない場合があります。</p></div>
+        <summary>口コミの<wbr>削除は<wbr>必ずできますか？</summary>
+        <div class="ra-faq-body"><p>各プラットフォームの<wbr>ポリシーに<wbr>基づく<wbr>削除申請を<wbr>代行しますが、<wbr>削除を<wbr>保証する<wbr>ものでは<wbr>ありません。<wbr>正当な<wbr>申請であっても、<wbr>プラットフォームの<wbr>判断に<wbr>よって<wbr>削除が<wbr>認められない<wbr>場合が<wbr>あります。</p></div>
       </details>
       <details class="ra-faq-item">
-        <summary>法的対応（訴訟・仮処分など）も依頼できますか？</summary>
-        <div class="ra-faq-body"><p>法的手続きには対応しておりません。法的対応が必要な案件については、弁護士へのご相談をお勧めします。</p></div>
+        <summary>法的対応<wbr>（訴訟・仮処分など）も<wbr>依頼できますか？</summary>
+        <div class="ra-faq-body"><p>法的手続きには<wbr>対応しておりません。<wbr>法的対応が<wbr>必要な<wbr>案件に<wbr>ついては、<wbr>弁護士への<wbr>ご相談を<wbr>お勧めします。</p></div>
       </details>
       <details class="ra-faq-item">
-        <summary>対策内容はどうやって確認できますか？</summary>
-        <div class="ra-faq-body"><p>毎月の月次レポートにて、実施内容・進捗・次月の方針をご報告します。また、随時のご質問・ご相談にも対応します。</p></div>
+        <summary>対策内容は<wbr>どうやって<wbr>確認できますか？</summary>
+        <div class="ra-faq-body"><p>毎月の<wbr>月次レポートにて、<wbr>実施内容・進捗・次月の<wbr>方針を<wbr>ご報告します。<wbr>また、<wbr>随時の<wbr>ご質問・<wbr>ご相談にも<wbr>対応します。</p></div>
       </details>
       <details class="ra-faq-item">
-        <summary>契約前に現状を教えてもらえますか？</summary>
-        <div class="ra-faq-body"><p>はい。無料診断にて、サジェスト・検索結果・生成AI 3媒体の現状をご報告した上でご提案します。費用が発生するのはご契約後からです。</p></div>
+        <summary>契約前に<wbr>現状を<wbr>教えて<wbr>もらえますか？</summary>
+        <div class="ra-faq-body"><p>はい。<wbr>無料診断にて、<wbr>サジェスト・検索結果<wbr>・生成AI 3媒体の<wbr>現状を<wbr>ご報告した上で<wbr>ご提案します。<wbr>費用が<wbr>発生するのは<wbr>ご契約後からです。</p></div>
       </details>
       <details class="ra-faq-item">
-        <summary>解約はいつでもできますか？</summary>
-        <div class="ra-faq-body"><p>月単位のご契約のため、翌月以降はいつでも解約可能です。解約のご連絡は月末までにいただければ、翌月分からの請求が発生しません。</p></div>
+        <summary>解約は<wbr>いつでも<wbr>できますか？</summary>
+        <div class="ra-faq-body"><p>月単位の<wbr>ご契約の<wbr>ため、<wbr>翌月以降は<wbr>いつでも<wbr>解約可能です。<wbr>解約の<wbr>ご連絡は<wbr>月末までに<wbr>いただければ、<wbr>翌月分からの<wbr>請求が<wbr>発生しません。</p></div>
       </details>
     </div>
   </div>
@@ -1016,14 +1019,14 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
   <div class="ra-container">
     <div class="ra-head">
       <span class="ra-eyebrow">CONTACT</span>
-      <h2 class="ra-h2">無料診断・資料のご請求</h2>
-      <p class="ra-lead">まずはお気軽にご相談ください。費用は一切かかりません。</p>
+      <h2 class="ra-h2">無料診断・<wbr>資料の<wbr>ご請求</h2>
+      <p class="ra-lead">まずは<wbr>お気軽に<wbr>ご相談ください。<br class="ra-br">費用は<wbr>一切かかりません。</p>
     </div>
     <div class="ra-forms-wrap">
       <div class="ra-form-block" id="ra-form-doc">
         <div class="ra-form-block-head">
-          <h3>資料ダウンロード（無料）</h3>
-          <p>サービス概要PDFをメールでお送りします。</p>
+          <h3>資料ダウンロード<wbr>（無料）</h3>
+          <p>サービス概要PDFを<wbr>メールで<wbr>お送りします。</p>
         </div>
         <form action="contact.php" method="POST" class="ra-form" novalidate>
           <input type="hidden" name="form_variant" value="advisory_doc">
@@ -1049,14 +1052,14 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
             <label class="ra-form-label">電話番号 <span class="ra-optional">任意</span></label>
             <input type="tel" name="tel" class="ra-form-input" placeholder="03-0000-0000">
           </div>
-          <button type="submit" class="ra-btn ra-btn--primary ra-form-submit">資料をダウンロードする</button>
-          <p class="ra-form-privacy">送信後、PDFのダウンロードリンクをメールでお送りします。<a href="https://luminage.co.jp/privacy/" target="_blank" rel="noopener">プライバシーポリシー</a>に同意の上、送信してください。</p>
+          <button type="submit" class="ra-btn ra-btn--primary ra-form-submit">資料を<wbr>ダウンロードする</button>
+          <p class="ra-form-privacy">送信後、<wbr>PDFの<wbr>ダウンロードリンクを<wbr>メールで<wbr>お送りします。<a href="https://luminage.co.jp/privacy/" target="_blank" rel="noopener"><wbr>プライバシーポリシー</a>に<wbr>同意の<wbr>上、<wbr>送信してください。</p>
         </form>
       </div>
       <div class="ra-form-block" id="ra-form-diagnosis">
         <div class="ra-form-block-head">
-          <h3>無料診断のご依頼</h3>
-          <p>現状を無料で診断し、担当者からご連絡します。</p>
+          <h3>無料診断の<wbr>ご依頼</h3>
+          <p>現状を<wbr>無料で<wbr>診断し、<wbr>担当者から<wbr>ご連絡します。</p>
         </div>
         <form action="contact.php" method="POST" class="ra-form" novalidate>
           <input type="hidden" name="form_variant" value="advisory">
@@ -1083,15 +1086,15 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
             <input type="tel" name="tel" class="ra-form-input" placeholder="03-0000-0000">
           </div>
           <div class="ra-form-row">
-            <label class="ra-form-label">気になっている範囲 <span class="ra-required">必須</span><br><small style="font-weight:500;color:var(--ra-muted);">（複数選択可）</small></label>
+            <label class="ra-form-label">気に<wbr>なっている<wbr>範囲 <span class="ra-required">必須</span><br><small style="font-weight:500;color:var(--ra-muted);">（複数選択可）</small></label>
             <div class="ra-form-checks">
-              <label class="ra-form-check"><input type="checkbox" name="scope[]" value="検索のサジェスト・関連ワード">検索のサジェスト・関連ワード</label>
-              <label class="ra-form-check"><input type="checkbox" name="scope[]" value="検索結果の記事・掲示板">検索結果の記事・掲示板</label>
-              <label class="ra-form-check"><input type="checkbox" name="scope[]" value="生成AIの回答">生成AIの回答</label>
+              <label class="ra-form-check"><input type="checkbox" name="scope[]" value="検索のサジェスト・関連ワード">検索の<wbr>サジェスト・関連ワード</label>
+              <label class="ra-form-check"><input type="checkbox" name="scope[]" value="検索結果の記事・掲示板">検索結果の<wbr>記事・掲示板</label>
+              <label class="ra-form-check"><input type="checkbox" name="scope[]" value="生成AIの回答">生成AIの<wbr>回答</label>
               <label class="ra-form-check"><input type="checkbox" name="scope[]" value="Googleクチコミ">Googleクチコミ</label>
               <label class="ra-form-check"><input type="checkbox" name="scope[]" value="転職口コミ">転職口コミ</label>
               <label class="ra-form-check"><input type="checkbox" name="scope[]" value="SNS">SNS</label>
-              <label class="ra-form-check"><input type="checkbox" name="scope[]" value="まだ分からない">まだ分からない</label>
+              <label class="ra-form-check"><input type="checkbox" name="scope[]" value="まだ分からない">まだ<wbr>分からない</label>
             </div>
           </div>
           <div class="ra-form-row">
@@ -1105,16 +1108,16 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
             </select>
           </div>
           <div class="ra-form-row">
-            <label class="ra-form-label">詳細・ご要望 <span class="ra-optional">任意</span></label>
+            <label class="ra-form-label">詳細・<wbr>ご要望 <span class="ra-optional">任意</span></label>
             <textarea name="message" class="ra-form-input ra-form-textarea" placeholder="具体的な課題や気になっていることをご記入ください。"></textarea>
           </div>
-          <button type="submit" class="ra-btn ra-btn--primary ra-form-submit">無料診断を依頼する</button>
-          <p class="ra-form-privacy">半日以内に担当者よりご連絡します（土日祝含む）。<a href="https://luminage.co.jp/privacy/" target="_blank" rel="noopener">プライバシーポリシー</a>に同意の上、送信してください。</p>
+          <button type="submit" class="ra-btn ra-btn--primary ra-form-submit">無料診断を<wbr>依頼する</button>
+          <p class="ra-form-privacy">半日以内に<wbr>担当者より<wbr>ご連絡します<wbr>（土日祝含む）。<a href="https://luminage.co.jp/privacy/" target="_blank" rel="noopener"><wbr>プライバシーポリシー</a>に<wbr>同意の<wbr>上、<wbr>送信してください。</p>
         </form>
       </div>
     </div>
     <div style="text-align:center;margin-top:40px;">
-      <p style="font-size:16px;color:var(--ra-muted);margin-bottom:6px;">お電話でのお問い合わせ</p>
+      <p style="font-size:16px;color:var(--ra-muted);margin-bottom:6px;">お電話での<wbr>お問い<wbr>合わせ</p>
       <a href="tel:0355348907" style="font-size:1.5rem;font-weight:700;color:var(--ra-navy);text-decoration:none;">03-5534-8907</a>
       <p style="font-size:15px;color:var(--ra-muted);margin-top:4px;">平日 10:00〜18:00</p>
     </div>
@@ -1133,8 +1136,8 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
       <nav class="ra-footer-nav">
         <a href="https://luminage.co.jp/" target="_blank" rel="noopener">会社概要</a>
         <a href="https://luminage.co.jp/privacy/" target="_blank" rel="noopener">プライバシーポリシー</a>
-        <a href="#ra-faq">よくあるご質問</a>
-        <a href="#ra-contact">お問い合わせ</a>
+        <a href="#ra-faq">よく<wbr>ある<wbr>ご質問</a>
+        <a href="#ra-contact">お問い<wbr>合わせ</a>
       </nav>
     </div>
     <p class="ra-footer-copy">&copy; 2025 Luminage Inc.</p>
@@ -1143,7 +1146,7 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
 
 <div class="ra-sticky-cta" id="ra-sticky-cta" aria-hidden="true">
   <div class="ra-sticky-cta-inner">
-    <a href="#ra-form-diagnosis" class="ra-btn ra-btn--primary">無料診断を依頼する</a>
+    <a href="#ra-form-diagnosis" class="ra-btn ra-btn--primary">無料診断を<wbr>依頼する</a>
     <a href="#ra-form-doc" class="ra-btn ra-btn--outline">資料ダウンロード</a>
   </div>
 </div>
