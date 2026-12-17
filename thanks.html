@@ -69,11 +69,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       font-size: 0.95rem;
       text-decoration: none;
     }
-    .btn-doc { background: #c9a54e; color: #1c2230; margin-bottom: 20px; }
     .btn-back { background: #1c2230; color: #fff; }
-    .doc-only { display: none; }
-    .is-doc .doc-only { display: block; }
-    .is-doc .diag-only { display: none; }
     @media (max-width: 480px) { .card { padding: 44px 22px; } .btn { padding: 15px 24px; } }
   </style>
 </head>
@@ -83,26 +79,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
   <div class="card" id="card">
-    <div class="doc-only">
-      <h1>資料の<wbr>ご請求<wbr>ありがとう<wbr>ございます</h1>
-      <p>下の<wbr>ボタンから<wbr>「検索・AIレピュテーション顧問」の<wbr>サービス資料を<wbr>ダウンロードいただけます。<br>同じリンクを<wbr>ご登録の<wbr>メールアドレスにも<wbr>お送りしました。</p>
-      <a class="btn btn-doc" id="doc-link" href="#" target="_blank" rel="noopener">サービス資料<wbr>（PDF）を<wbr>ダウンロード</a>
-      <p>無料診断や<wbr>お見積もりの<wbr>ご相談は、<wbr>お電話でも<wbr>承ります。<br><a class="tel" href="tel:0355348907">03-5534-8907</a></p>
-    </div>
-    <div class="diag-only">
-      <h1>送信が<wbr>完了しました</h1>
-      <p>無料診断の<wbr>ご依頼<wbr>ありがとう<wbr>ございます。<br>内容を<wbr>確認の<wbr>うえ、<wbr>担当者より<strong><wbr>半日以内</strong>に<wbr>ご連絡いたします<wbr>（土日祝日含む）。<br><br>お急ぎの<wbr>場合は<wbr>お電話ください。<br><a class="tel" href="tel:0355348907">03-5534-8907</a></p>
-    </div>
+    <h1>送信が<wbr>完了しました</h1>
+    <p>お申し込み<wbr>ありがとう<wbr>ございます。<br>内容を<wbr>確認の<wbr>うえ、<wbr>担当者より<strong><wbr>半日以内</strong>に<wbr>ご連絡いたします<wbr>（土日祝日含む）。<br>資料を<wbr>ご請求<wbr>いただいた<wbr>場合は、<wbr>担当者より<wbr>メールにて<wbr>お送りします。<br><br>お急ぎの<wbr>場合は<wbr>お電話ください。<br><a class="tel" href="tel:0355348907">03-5534-8907</a></p>
     <a class="btn btn-back" href="index.html">ページへ<wbr>戻る</a>
   </div>
-<script>
-  // サービス資料PDFのURL（仮）。PDFができたら差し替える。contact.php の RA_DOC_URL も同じ値にする
-  var RA_DOC_URL = 'https://luminage.co.jp/outline/reputation-advisory/reputation-advisory.pdf';
-  if (new URLSearchParams(location.search).get('v') === 'advisory_doc') {
-    document.getElementById('card').classList.add('is-doc');
-    document.getElementById('doc-link').href = RA_DOC_URL;
-  }
-</script>
 <script type="text/javascript" charset="utf-8" src="https://heatmap.kenga.tech/heatmaps-qkezrsmcnjiuwerp.js"></script>
 </body>
 </html>
