@@ -130,16 +130,25 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
 .ra-step-flow h3{font-size:17px;font-weight:700;color:var(--ra-navy);margin-bottom:8px;}
 .ra-step-flow p{font-size:15px;color:var(--ra-muted);}
 @media(max-width:720px){.ra-steps-flow{grid-template-columns:1fr;gap:16px;}.ra-steps-flow::before{display:none;}.ra-step-flow{text-align:left;display:flex;gap:14px;padding:0;}.ra-step-flow-num{flex-shrink:0;margin:0;}}
-.ra-scope-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
-.ra-scope{background:#fff;border-radius:var(--ra-radius);border-left:4px solid var(--ra-navy);padding:20px 20px;}
-.ra-scope--ai{border-left-color:var(--ra-yellow);background:var(--ra-navy-soft);}
-.ra-scope h3{font-size:17px;color:var(--ra-navy);margin-bottom:10px;font-weight:700;}
-.ra-chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;}
-.ra-chips li{font-size:14px;background:var(--ra-bg);border:1px solid var(--ra-line);border-radius:4px;padding:3px 9px;}
-.ra-scope--ai .ra-chips li{background:#fff;border-color:var(--ra-navy);color:var(--ra-navy);font-weight:700;}
-.ra-scope-note{font-size:13px;color:var(--ra-muted);margin-top:8px;}
-@media(max-width:900px){.ra-scope-grid{grid-template-columns:repeat(2,1fr);}}
-@media(max-width:600px){.ra-scope-grid{grid-template-columns:1fr;}}
+.ra-scope-table{background:#fff;border-radius:var(--ra-radius);box-shadow:0 2px 14px rgba(28,34,48,.06);overflow:hidden;}
+.ra-scope-row{display:grid;grid-template-columns:260px 1fr;border-top:1px solid var(--ra-line);}
+.ra-scope-row:first-child{border-top:0;}
+.ra-scope-cat{background:var(--ra-navy);color:#fff;padding:22px 24px;display:flex;flex-direction:column;justify-content:center;}
+.ra-scope-row+.ra-scope-row .ra-scope-cat{border-top:1px solid rgba(255,255,255,.12);}
+.ra-scope-cat h3{font-size:20px;font-weight:900;line-height:1.4;margin:0;}
+.ra-scope-cat p{font-size:14px;font-weight:500;color:#d6d8de;margin:4px 0 0;line-height:1.5;}
+.ra-scope-badge{display:inline-block;align-self:flex-start;margin-top:8px;font-size:13px;font-weight:700;background:var(--ra-yellow);color:var(--ra-navy);border-radius:999px;padding:2px 12px;line-height:1.6;}
+.ra-scope-list{list-style:none;margin:0;padding:20px 28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 24px;align-content:center;}
+.ra-scope-list li{position:relative;padding-left:26px;font-size:17px;font-weight:700;color:var(--ra-text);line-height:1.5;}
+.ra-scope-list li::before{content:"";position:absolute;left:0;top:.2em;width:18px;height:18px;border-radius:50%;background:var(--ra-yellow) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.2l2.6 2.6L12 5.4' fill='none' stroke='%231c2230' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat;}
+.ra-scope-list small{display:block;font-size:13px;font-weight:500;color:var(--ra-muted);}
+.ra-scope-row--ai .ra-scope-cat{background:var(--ra-yellow);color:var(--ra-navy);}
+.ra-scope-row--ai .ra-scope-cat p{color:var(--ra-navy);}
+.ra-scope-row--ai .ra-scope-badge{background:var(--ra-navy);color:#fff;}
+.ra-scope-row--ai .ra-scope-list{background:var(--ra-navy-soft);}
+.ra-scope-row--ai .ra-scope-list li{font-size:19px;}
+@media(max-width:900px){.ra-scope-row{grid-template-columns:200px 1fr;}.ra-scope-list{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:600px){.ra-scope-row{grid-template-columns:1fr;}.ra-scope-cat{padding:14px 18px;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:2px 10px;}.ra-scope-cat h3{font-size:18px;}.ra-scope-cat p{margin:0;font-size:13px;}.ra-scope-badge{margin-top:0;align-self:center;}.ra-scope-list{padding:16px 18px;gap:10px 14px;}.ra-scope-list li{font-size:15px;padding-left:24px;}.ra-scope-row--ai .ra-scope-list li{font-size:16px;}}
 .ra-solutions{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;}
 .ra-solution{background:#fff;border-radius:var(--ra-radius);border:1px solid var(--ra-line);overflow:hidden;}
 .ra-solution-head{background:var(--ra-navy);color:#fff;padding:16px 22px;}
@@ -548,13 +557,13 @@ body.ra-body{font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;c
       <h2 class="ra-h2">30以上の<wbr>媒体を<wbr>対象とした、<br>横断的な<wbr>評判管理。</h2>
     </div>
     <figure class="ra-figure ra-figure--sm"><img src="img/scope.webp" width="1040" height="1033" loading="lazy" decoding="async" alt="監視対象：検索結果、サジェスト、関連キーワード、口コミサイト、SNS・掲示板、生成AI（ChatGPT / AI Mode / Copilot）" class="ra-visual"></figure>
-    <div class="ra-scope-grid">
-      <div class="ra-scope"><h3>検索エンジン<wbr>（Google・Yahoo!・Bing）</h3><ul class="ra-chips"><li>サジェスト<wbr>（PC・モバイル）</li><li>関連ワード<wbr>（PC・モバイル）</li><li>検索結果<wbr>（PC・モバイル）</li><li>ナビゲーションワード<wbr>（Google）</li><li>他の<wbr>人は<wbr>こちらも<wbr>検索<wbr>（Google・Yahoo!）</li><li>AIに<wbr>よる<wbr>概要<wbr>（AI Overviews）</li></ul></div>
-      <div class="ra-scope ra-scope--ai"><h3>生成AI<wbr>（全プラン共通・3媒体）</h3><ul class="ra-chips"><li>ChatGPT</li><li>Google AI Mode<wbr>（AIモード）</li><li>Microsoft Copilot</li></ul></div>
-      <div class="ra-scope"><h3>口コミ・転職サイト</h3><ul class="ra-chips"><li>Googleクチコミ</li><li>OpenWork</li><li>転職会議</li><li>エンゲージ 会社の<wbr>評判</li><li>キャリコネ</li></ul></div>
-      <div class="ra-scope"><h3>SNS・動画・EC</h3><ul class="ra-chips"><li>X<wbr>（旧Twitter）</li><li>YouTube<wbr>（サジェスト・検索結果）</li><li>TikTokサジェスト</li><li>Amazonサジェスト</li><li>楽天サジェスト</li></ul></div>
-      <div class="ra-scope"><h3>掲示板・Q&amp;A</h3><ul class="ra-chips"><li>5ちゃんねる</li><li>したらば<wbr>掲示板</li><li>爆サイ</li><li>ホストラブ</li><li>メンエス</li><li>Yahoo!知恵袋</li></ul></div>
-      <div class="ra-scope"><h3>その<wbr>他</h3><ul class="ra-chips"><li>Yahoo!ファイナンス</li><li>JPnumber</li><li>e戸建て</li><li>マンションコミュニティ</li></ul></div>
+    <div class="ra-scope-table">
+      <div class="ra-scope-row"><div class="ra-scope-cat"><h3>検索エンジン</h3><p>Google・Yahoo!・Bing</p></div><ul class="ra-scope-list"><li>サジェスト<small>PC・モバイル</small></li><li>関連ワード<small>PC・モバイル</small></li><li>検索結果<small>PC・モバイル</small></li><li>ナビゲーション<wbr>ワード<small>Google</small></li><li>他の<wbr>人は<wbr>こちらも<wbr>検索<small>Google・Yahoo!</small></li><li>AIに<wbr>よる<wbr>概要<small>AI Overviews</small></li></ul></div>
+      <div class="ra-scope-row ra-scope-row--ai"><div class="ra-scope-cat"><h3>生成AI</h3><span class="ra-scope-badge">全プラン共通</span></div><ul class="ra-scope-list"><li>ChatGPT</li><li>Google AI Mode<small>AIモード</small></li><li>Microsoft Copilot</li></ul></div>
+      <div class="ra-scope-row"><div class="ra-scope-cat"><h3>口コミ・<wbr>転職サイト</h3></div><ul class="ra-scope-list"><li>Googleクチコミ</li><li>OpenWork</li><li>転職会議</li><li>エンゲージ<small>会社の評判</small></li><li>キャリコネ</li></ul></div>
+      <div class="ra-scope-row"><div class="ra-scope-cat"><h3>SNS・動画・EC</h3></div><ul class="ra-scope-list"><li>X<small>旧Twitter</small></li><li>YouTube<small>サジェスト・検索結果</small></li><li>TikTok<small>サジェスト</small></li><li>Amazon<small>サジェスト</small></li><li>楽天<small>サジェスト</small></li></ul></div>
+      <div class="ra-scope-row"><div class="ra-scope-cat"><h3>掲示板・Q&amp;A</h3></div><ul class="ra-scope-list"><li>5ちゃんねる</li><li>したらば<wbr>掲示板</li><li>爆サイ</li><li>ホストラブ</li><li>メンエス</li><li>Yahoo!知恵袋</li></ul></div>
+      <div class="ra-scope-row"><div class="ra-scope-cat"><h3>その<wbr>他</h3></div><ul class="ra-scope-list"><li>Yahoo!<wbr>ファイナンス</li><li>JPnumber</li><li>e戸建て</li><li>マンション<wbr>コミュニティ</li></ul></div>
     </div>
     <p class="ra-note">※監視対象および<wbr>実施可能な<wbr>改善施策は<wbr>契約プランや<wbr>対象媒体に<wbr>よって<wbr>異なります。</p>
   </div>
